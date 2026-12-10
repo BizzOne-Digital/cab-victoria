@@ -1,0 +1,17 @@
+import JsonLd from '@/components/JsonLd'
+import { pageMeta, breadcrumbLd } from '@/lib/seo'
+
+export const metadata = pageMeta(
+  '/fleet',
+  'Our Fleet: Wheelchair Van, Limo & 20-Seat Bus | BookaCab',
+  'Compare BookaCab’s 7 vehicles in Victoria, BC: sedan, SUV, wheelchair accessible van, stretch limo and group bus for up to 20 passengers.',
+)
+
+export default function Layout({ children }: { children: React.ReactNode }) {
+  return (
+    <>
+      <JsonLd data={{ '@context': 'https://schema.org', ...breadcrumbLd([{ name: 'Fleet', path: '/fleet' }]) }} />
+      {children}
+    </>
+  )
+}

@@ -8,11 +8,11 @@ const Tick = () => <svg width="13" height="13" viewBox="0 0 24 24" fill="none" s
 const Star = () => <svg width="15" height="15" viewBox="0 0 24 24" fill="var(--gold)"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
 
 const svcs = [
-  {title:'Airport & Ferry Transfer',sub:'Send your flight details for Victoria Airport (YYJ). We track your flight.',img:'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80',href:'/services'},
+  {title:'Airport & Ferry Transfer',sub:'Send your flight details for Victoria Airport (YYJ). We track your flight.',img:'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80',href:'/airport-ferry-transfers'},
   {title:'Victoria City Tours',sub:'1 hour, 2 hours, 3 hours, 4 hours or Full day. You pick the time.',img:'/tours/inner-harbour-day.webp',href:'/tours'},
   {title:'Outstation Trips',sub:'Vancouver, Whistler, Nanaimo, Tofino, Port Hardy & more.',img:'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=800&q=80',href:'/services#outstation-trips'},
-  {title:'Cowichan Valley Wine / Cider / Distillery & Craft Spirits Tour',sub:'4–6 hours. Taste the best of Cowichan Valley.',img:'https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=800&q=80',href:'/services#cowichan-valley'},
-  {title:'Malahat Skywalk & Castle Tour',sub:'4–5 hours. Walk above treetops & visit a castle.',img:'/services/malahat-tour.jpg',href:'/services#malahat-skywalk'},
+  {title:'Cowichan Valley Wine / Cider / Distillery & Craft Spirits Tour',sub:'4–6 hours. Taste the best of Cowichan Valley.',img:'https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=800&q=80',href:'/tours/cowichan-valley-wine-tour'},
+  {title:'Malahat Skywalk & Castle Tour',sub:'4–5 hours. Walk above treetops & visit a castle.',img:'/services/malahat-tour.jpg',href:'/tours/malahat-skywalk'},
 ]
 
 const fleetItems = [
@@ -68,7 +68,7 @@ export default function Home() {
     {/* ── HERO ── */}
     <section style={{minHeight:'100svh',position:'relative',display:'flex',alignItems:'center',paddingTop:80,paddingBottom:60}}>
       <div style={{position:'absolute',inset:0,zIndex:0}}>
-        <Image src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=1600&q=85" alt="Open road" fill style={{objectFit:'cover'}} priority unoptimized />
+        <Image src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=1600&q=85" alt="Private driver on the road in Victoria BC" fill style={{objectFit:'cover'}} sizes="100vw" priority />
         <div style={{position:'absolute',inset:0,background:'linear-gradient(90deg,rgba(0,0,0,0.93) 0%,rgba(0,0,0,0.6) 55%,rgba(0,0,0,0.2) 100%)'}} />
         <div style={{position:'absolute',inset:0,background:'linear-gradient(0deg,rgba(10,10,10,1) 0%,transparent 30%)'}} />
       </div>
@@ -80,11 +80,14 @@ export default function Home() {
             <span style={{fontSize:10,fontWeight:700,letterSpacing:'0.14em',textTransform:'uppercase',color:'var(--gold)'}}>Victoria, BC · Available Now</span>
           </div>
 
-          <h1 className="font-display" style={{fontSize:'clamp(2.8rem,10vw,7rem)',lineHeight:0.9,marginBottom:20}}>
-            RIDE IN<br />
-            <span style={{WebkitTextStroke:'2px var(--gold)',color:'transparent'}}>STYLE.</span><br />
-            ARRIVE IN<br />COMFORT.
+          <h1 style={{fontSize:'clamp(14px,2.2vw,18px)',fontWeight:700,letterSpacing:'0.04em',color:'rgba(255,255,255,0.85)',marginBottom:12}}>
+            Private Driver &amp; Airport Transfers in Victoria, BC
           </h1>
+          <p className="font-display" style={{fontSize:'clamp(2.8rem,10vw,7rem)',lineHeight:0.9,marginBottom:20}}>
+            RIDE IN{' '}<br />
+            <span style={{WebkitTextStroke:'2px var(--gold)',color:'transparent'}}>STYLE.</span>{' '}<br />
+            ARRIVE IN{' '}<br />COMFORT.
+          </p>
 
           <p style={{fontSize:'clamp(13px,2vw,16px)',color:'rgba(255,255,255,0.5)',lineHeight:1.8,maxWidth:480,marginBottom:28}}>
             Your ride across Victoria — airport pickups, city tours, long trips, and wheelchair accessible vans. 1 to 20 passengers. Jay drives personally.
@@ -141,6 +144,7 @@ export default function Home() {
               <a href="sms:+12509868284?body=Hi Jay, I need a wheelchair accessible ride." className="btn-primary" style={{fontSize:12,padding:'10px 20px'}}>💬 Text Jay</a>
               <a href="https://wa.me/12509868284?text=Hi Jay, I need a wheelchair accessible ride." className="btn-secondary" style={{fontSize:12,padding:'10px 20px'}}>WhatsApp</a>
               <a href="mailto:1cab.victoria@gmail.com?subject=Wheelchair Accessible Ride" className="btn-secondary" style={{fontSize:12,padding:'10px 20px'}}>✉ Email</a>
+              <Link href="/wheelchair-accessible-rides" className="btn-secondary" style={{fontSize:12,padding:'10px 20px'}}>Wheelchair accessible rides in Victoria →</Link>
             </div>
           </div>
         </div>
@@ -292,7 +296,7 @@ export default function Home() {
           </div>
 
           <div style={{background:'rgba(245,166,35,0.04)',border:'1px solid rgba(245,166,35,0.15)',padding:'clamp(24px,4vw,48px)',textAlign:'center'}}>
-            <div style={{fontSize:56,color:'rgba(245,166,35,0.15)',fontFamily:'serif',lineHeight:0.8,marginBottom:14}}>"</div>
+            <div style={{fontSize:56,color:'rgba(245,166,35,0.15)',fontFamily:'serif',lineHeight:0.8,marginBottom:14}}>“</div>
             <blockquote className="font-display" style={{fontSize:'clamp(1.2rem,2.5vw,1.9rem)',lineHeight:1.2,color:'#e8e8e8',marginBottom:18}}>ASSURED SERVICE AT ALL TIMES</blockquote>
             <div style={{width:36,height:1,background:'var(--gold)',margin:'0 auto 14px'}} />
             <div style={{fontSize:10,color:'rgba(255,255,255,0.25)',letterSpacing:'0.1em',textTransform:'uppercase',marginBottom:18}}>Jaydeep Mohan · Your Driver</div>
@@ -300,8 +304,7 @@ export default function Home() {
             <p style={{fontSize:10,fontWeight:700,letterSpacing:'0.1em',textTransform:'uppercase',color:'rgba(255,255,255,0.25)',marginBottom:12}}>Leave a Review</p>
             <div style={{display:'flex',gap:8,justifyContent:'center',flexWrap:'wrap'}}>
               <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:10,padding:'8px 14px'}}>⭐ Google</a>
-              <a href="https://www.tripadvisor.com" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:10,padding:'8px 14px'}}>Trip Advisor</a>
-              <a href="https://www.viator.com" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:10,padding:'8px 14px'}}>Viator</a>
+              {/* TripAdvisor / Viator hidden until BookaCab's own listing URLs are confirmed by the client */}
             </div>
           </div>
         </div>

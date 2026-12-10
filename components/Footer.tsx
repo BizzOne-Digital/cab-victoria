@@ -20,15 +20,23 @@ export default function Footer() {
           </div>
           <div>
             <p style={{fontSize:10,fontWeight:700,letterSpacing:'0.1em',textTransform:'uppercase',color:'var(--gold)',marginBottom:12}}>Services</p>
-            {['Airport & Ferry Transfer','City Tours','Outstation Trips','Designated Driver','Cowichan Valley Wine Tour','Malahat Skywalk & Castle Tour','Limousine'].map(s=>(
-              <Link key={s} href="/services" style={{display:'block',fontSize:12,color:'#3a3a3a',textDecoration:'none',marginBottom:6,transition:'color 0.2s'}}
+            {[
+              {h:'/airport-ferry-transfers',l:'Victoria airport transfer'},
+              {h:'/wheelchair-accessible-rides',l:'Wheelchair accessible taxi Victoria'},
+              {h:'/tours',l:'Private Victoria city tours'},
+              {h:'/limousine-service',l:'Limo service Victoria'},
+              {h:'/tours/butchart-gardens',l:'Butchart Gardens tour'},
+              {h:'/tours/cowichan-valley-wine-tour',l:'Cowichan Valley wine tour'},
+              {h:'/tours/malahat-skywalk',l:'Malahat SkyWalk tour'},
+            ].map(({h,l})=>(
+              <Link key={h} href={h} style={{display:'block',fontSize:12,color:'#3a3a3a',textDecoration:'none',marginBottom:6,transition:'color 0.2s'}}
                 onMouseEnter={e=>(e.currentTarget.style.color='var(--gold)')}
-                onMouseLeave={e=>(e.currentTarget.style.color='#3a3a3a')}>{s}</Link>
+                onMouseLeave={e=>(e.currentTarget.style.color='#3a3a3a')}>{l}</Link>
             ))}
           </div>
           <div>
             <p style={{fontSize:10,fontWeight:700,letterSpacing:'0.1em',textTransform:'uppercase',color:'var(--gold)',marginBottom:12}}>Quick Links</p>
-            {[{h:'/fleet',l:'Our Fleet'},{h:'/tours',l:'Victoria Tours'},{h:'/about',l:'About Jay'},{h:'/contact',l:'Contact'}].map(({h,l})=>(
+            {[{h:'/services',l:'All services'},{h:'/fleet',l:'Our fleet'},{h:'/about',l:'About Jay'},{h:'/contact',l:'Contact'}].map(({h,l})=>(
               <Link key={h} href={h} style={{display:'block',fontSize:12,color:'#3a3a3a',textDecoration:'none',marginBottom:6,transition:'color 0.2s'}}
                 onMouseEnter={e=>(e.currentTarget.style.color='var(--gold)')}
                 onMouseLeave={e=>(e.currentTarget.style.color='#3a3a3a')}>{l}</Link>
@@ -42,12 +50,13 @@ export default function Footer() {
             </a>
             <a href="tel:+12509868284" style={{display:'block',fontSize:12,color:'#3a3a3a',textDecoration:'none',marginBottom:6}}>📞 +1 (250) 986-8284</a>
             <a href="sms:+12509868284" style={{display:'block',fontSize:12,color:'#3a3a3a',textDecoration:'none',marginBottom:6}}>💬 Text +1 (250) 986-8284</a>
-            <a href="mailto:1cab.victoria@gmail.com" style={{display:'block',fontSize:12,color:'#3a3a3a',textDecoration:'none',wordBreak:'break-all'}}>✉ 1cab.victoria@gmail.com</a>
+            <a href="mailto:1cab.victoria@gmail.com" style={{display:'block',fontSize:12,color:'#3a3a3a',textDecoration:'none',wordBreak:'break-all',marginBottom:6}}>✉ 1cab.victoria@gmail.com</a>
+            <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noreferrer" style={{display:'block',fontSize:12,color:'#3a3a3a',textDecoration:'none'}}>⭐ Review us on Google</a>
           </div>
         </div>
         <div className="footer-bot" style={{borderTop:'1px solid #111',paddingTop:18}}>
-          <span style={{fontSize:11,color:'#252525'}}>© 2025 BookaCab Victoria · Jaydeep Mohan</span>
-          <span style={{fontSize:11,color:'#252525'}}>Serving Victoria, BC & beyond</span>
+          <span style={{fontSize:11,color:'#252525'}}>© {new Date().getFullYear()} BookaCab Victoria · Jaydeep Mohan</span>
+          <span style={{fontSize:11,color:'#252525'}}>Serving Victoria and Greater Victoria, BC</span>
         </div>
       </div>
     </footer>

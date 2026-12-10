@@ -1,4 +1,7 @@
 'use client'
+import Breadcrumbs from '@/components/Breadcrumbs'
+import JsonLd from '@/components/JsonLd'
+import { breadcrumbLd } from '@/lib/seo'
 import { useState, useRef } from 'react'
 import Image from 'next/image'
 
@@ -95,13 +98,15 @@ export default function ToursPage() {
     {/* ── HERO ── */}
     <section style={{height:'clamp(220px,36vw,400px)',position:'relative',display:'flex',alignItems:'flex-end',paddingBottom:36,overflow:'hidden'}}>
       <div style={{position:'absolute',inset:0}}>
-        <Image src="/tours/inner-harbour-day.webp" alt="Victoria" fill style={{objectFit:'cover'}} unoptimized priority />
+        <Image src="/tours/inner-harbour-day.webp" alt="Victoria BC Inner Harbour on a private city tour" fill style={{objectFit:'cover'}} sizes="100vw" priority />
         <div style={{position:'absolute',inset:0,background:'linear-gradient(0deg,rgba(0,0,0,0.92) 0%,rgba(0,0,0,0.22) 60%,rgba(0,0,0,0.5) 100%)'}} />
       </div>
       <div className="wrap page-hero" style={{position:'relative',zIndex:1,width:'100%'}}>
+        <JsonLd data={{ '@context': 'https://schema.org', ...breadcrumbLd([{ name: 'Tours', path: '/tours' }]) }} />
+        <Breadcrumbs crumbs={[{ name: 'Tours', path: '/tours' }]} />
         <div className="gold-bar" />
         <p style={{fontSize:10,fontWeight:700,letterSpacing:'0.14em',textTransform:'uppercase',color:'var(--gold)',marginBottom:6}}>Explore Victoria your way</p>
-        <h1 className="font-display" style={{fontSize:'clamp(2.2rem,7vw,5.5rem)',lineHeight:0.9}}>VICTORIA<br /><span style={{color:'var(--gold)'}}>CITY TOURS</span></h1>
+        <h1 className="font-display" style={{fontSize:'clamp(2.2rem,7vw,5.5rem)',lineHeight:0.9}}>PRIVATE VICTORIA{' '}<br /><span style={{color:'var(--gold)'}}>CITY TOURS</span></h1>
         <p style={{color:'rgba(255,255,255,0.4)',fontSize:'clamp(12px,1.8vw,14px)',maxWidth:480,lineHeight:1.7,marginTop:8}}>Pick a tour below to see all the stops. Every tour is fully customizable.</p>
       </div>
     </section>
@@ -240,6 +245,17 @@ export default function ToursPage() {
         </div>
       </section>
     )}
+
+    {/* ── More tours ── */}
+    <section style={{background:'#080808',padding:'clamp(36px,5vw,56px) 24px',borderTop:'1px solid #1a1a1a',textAlign:'center'}}>
+      <h2 className="font-display" style={{fontSize:'clamp(1.6rem,4vw,2.8rem)',marginBottom:16}}>More Private Tours from Victoria</h2>
+      <div style={{display:'flex',gap:10,justifyContent:'center',flexWrap:'wrap'}}>
+        <a href="/tours/butchart-gardens" className="btn-secondary">Private Butchart Gardens tour</a>
+        <a href="/tours/cowichan-valley-wine-tour" className="btn-secondary">Cowichan Valley wine tour</a>
+        <a href="/tours/malahat-skywalk" className="btn-secondary">Malahat SkyWalk &amp; Castle tour</a>
+        <a href="/wheelchair-accessible-rides" className="btn-secondary">Wheelchair accessible tours</a>
+      </div>
+    </section>
 
     {/* ── CTA ── */}
     <section style={{background:'#0a0a0a',padding:'clamp(40px,6vw,60px) 24px',borderTop:'1px solid #1a1a1a',textAlign:'center'}}>

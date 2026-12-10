@@ -15,16 +15,30 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
-  useEffect(() => { setOpen(false); setFabOpen(false) }, [pathname])
+  // Close menus on route change (state-during-render pattern, avoids setState in an effect)
+  const [prevPath, setPrevPath] = useState(pathname)
+  if (prevPath !== pathname) { setPrevPath(pathname); setOpen(false); setFabOpen(false) }
 
-  const links = [
+  const links: { href: string; label: string; children?: { href: string; label: string }[] }[] = [
     { href: '/', label: 'Home' },
-    { href: '/services', label: 'Services' },
-    { href: '/tours', label: 'Tours' },
+    { href: '/services', label: 'Services', children: [
+      { href: '/services', label: 'All Services' },
+      { href: '/airport-ferry-transfers', label: 'Airport & Ferry Transfers' },
+      { href: '/wheelchair-accessible-rides', label: 'Wheelchair Accessible Rides' },
+      { href: '/limousine-service', label: 'Limousine Service' },
+    ] },
+    { href: '/tours', label: 'Tours', children: [
+      { href: '/tours', label: 'City Tours' },
+      { href: '/tours/butchart-gardens', label: 'Butchart Gardens' },
+      { href: '/tours/cowichan-valley-wine-tour', label: 'Cowichan Valley' },
+      { href: '/tours/malahat-skywalk', label: 'Malahat SkyWalk' },
+    ] },
     { href: '/fleet', label: 'Fleet' },
     { href: '/about', label: 'About' },
     { href: '/contact', label: 'Contact' },
   ]
+  const isActive = (l: { href: string; children?: { href: string }[] }) =>
+    pathname === l.href || !!l.children?.some(c => pathname === c.href)
 
   return (
     <>
@@ -32,6 +46,12 @@ export default function Navbar() {
         .nb-topbar { display:flex; }
         .nb-desktop { display:flex; }
         .nb-burger  { display:none; }
+        .nb-dd { position:relative; }
+        .nb-dd-menu { display:none; position:absolute; top:100%; left:-14px; padding-top:12px; z-index:1001; }
+        .nb-dd:hover .nb-dd-menu, .nb-dd:focus-within .nb-dd-menu { display:block; }
+        .nb-dd-inner { background:rgba(10,10,10,0.98); border:1px solid rgba(245,166,35,0.2); border-radius:4px; padding:6px 0; min-width:230px; box-shadow:0 8px 28px rgba(0,0,0,0.6); }
+        .nb-dd-link { display:block; padding:9px 16px; font-size:12px; font-weight:600; color:#bbb; text-decoration:none; white-space:nowrap; }
+        .nb-dd-link:hover { background:rgba(245,166,35,0.08); color:var(--gold); }
         .fab-wrap { position:fixed; top:72px; right:18px; z-index:999; }
         .fab-btn { width:44px; height:44px; border-radius:50%; background:var(--gold); border:none; cursor:pointer; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 14px rgba(245,166,35,0.35); transition:transform 0.2s; }
         .fab-btn:hover { transform:scale(1.08); }
@@ -88,18 +108,29 @@ export default function Navbar() {
 
           {/* Desktop links */}
           <div className="nb-desktop" style={{gap:'1.75rem',alignItems:'center'}}>
-            {links.map(l => (
-              <Link key={l.href} href={l.href} style={{
-                textDecoration:'none',fontSize:12,fontWeight:600,
-                letterSpacing:'0.09em',textTransform:'uppercase',
-                color: pathname===l.href ? 'var(--gold)' : 'rgba(255,255,255,0.6)',
-                borderBottom: pathname===l.href ? '1px solid var(--gold)' : '1px solid transparent',
-                paddingBottom:2,transition:'color 0.2s',
-              }}
-                onMouseEnter={e=>(e.currentTarget.style.color='#fff')}
-                onMouseLeave={e=>(e.currentTarget.style.color=pathname===l.href?'var(--gold)':'rgba(255,255,255,0.6)')}
-              >{l.label}</Link>
-            ))}
+            {links.map(l => {
+              const link = (
+                <Link key={l.href} href={l.href} style={{
+                  textDecoration:'none',fontSize:12,fontWeight:600,
+                  letterSpacing:'0.09em',textTransform:'uppercase',
+                  color: isActive(l) ? 'var(--gold)' : 'rgba(255,255,255,0.6)',
+                  borderBottom: isActive(l) ? '1px solid var(--gold)' : '1px solid transparent',
+                  paddingBottom:2,transition:'color 0.2s',
+                }}
+                  onMouseEnter={e=>(e.currentTarget.style.color='#fff')}
+                  onMouseLeave={e=>(e.currentTarget.style.color=isActive(l)?'var(--gold)':'rgba(255,255,255,0.6)')}
+                >{l.label}{l.children ? ' ▾' : ''}</Link>
+              )
+              if (!l.children) return link
+              return (
+                <div key={l.href} className="nb-dd">
+                  {link}
+                  <div className="nb-dd-menu"><div className="nb-dd-inner">
+                    {l.children.map(c => <Link key={c.href+c.label} href={c.href} className="nb-dd-link">{c.label}</Link>)}
+                  </div></div>
+                </div>
+              )
+            })}
           </div>
 
           {/* Hamburger */}
@@ -117,12 +148,21 @@ export default function Navbar() {
         {open && (
           <div style={{background:'rgba(8,8,8,0.99)',borderTop:'1px solid rgba(245,166,35,0.1)',padding:'12px 16px 20px'}}>
             {links.map(l => (
-              <Link key={l.href} href={l.href} style={{
-                display:'block',padding:'13px 0',fontSize:15,fontWeight:600,
-                letterSpacing:'0.06em',textTransform:'uppercase',
-                color:pathname===l.href?'var(--gold)':'rgba(255,255,255,0.65)',
-                textDecoration:'none',borderBottom:'1px solid rgba(255,255,255,0.06)',
-              }}>{l.label}</Link>
+              <div key={l.href}>
+                <Link href={l.href} style={{
+                  display:'block',padding:'13px 0',fontSize:15,fontWeight:600,
+                  letterSpacing:'0.06em',textTransform:'uppercase',
+                  color:pathname===l.href?'var(--gold)':'rgba(255,255,255,0.65)',
+                  textDecoration:'none',borderBottom:'1px solid rgba(255,255,255,0.06)',
+                }}>{l.label}</Link>
+                {l.children?.filter(c => c.href !== l.href).map(c => (
+                  <Link key={c.href} href={c.href} style={{
+                    display:'block',padding:'10px 0 10px 16px',fontSize:13,fontWeight:500,
+                    color:pathname===c.href?'var(--gold)':'rgba(255,255,255,0.5)',
+                    textDecoration:'none',borderBottom:'1px solid rgba(255,255,255,0.04)',
+                  }}>{c.label}</Link>
+                ))}
+              </div>
             ))}
             <div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:8,marginTop:16}}>
               {[

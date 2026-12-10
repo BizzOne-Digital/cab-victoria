@@ -1,6 +1,6 @@
 'use client'
+import Breadcrumbs from '@/components/Breadcrumbs'
 import Image from 'next/image'
-import Link from 'next/link'
 
 const fleet = [
   {name:'Wheelchair Accessible Van',cap:'Up to 4 + wheelchair',img:'/services/wheelchair-van.jpg',note:'Rear ramp access, secured tie-downs, extra headroom. No mobility need is too much.',tags:['Rear ramp','Tie-downs','Inclusive'],ideal:'All mobility needs · Medical · Airport'},
@@ -38,13 +38,14 @@ export default function FleetPage() {
     {/* Hero */}
     <section style={{height:'clamp(240px,40vw,460px)',position:'relative',display:'flex',alignItems:'flex-end',paddingBottom:40,overflow:'hidden'}}>
       <div style={{position:'absolute',inset:0}}>
-        <Image src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=1600&q=85" alt="Premium fleet" fill style={{objectFit:'cover',objectPosition:'center 60%'}} unoptimized priority />
+        <Image src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=1600&q=85" alt="BookaCab vehicle fleet in Victoria BC" fill style={{objectFit:'cover',objectPosition:'center 60%'}} sizes="100vw" priority />
         <div style={{position:'absolute',inset:0,background:'linear-gradient(0deg,rgba(0,0,0,0.94) 0%,rgba(0,0,0,0.35) 55%,rgba(0,0,0,0.1) 100%)'}} />
       </div>
       <div className="wrap page-hero" style={{position:'relative',zIndex:1,width:'100%'}}>
+        <Breadcrumbs crumbs={[{ name: 'Fleet', path: '/fleet' }]} />
         <div className="gold-bar" />
         <p style={{fontSize:10,fontWeight:700,letterSpacing:'0.14em',textTransform:'uppercase',color:'var(--gold)',marginBottom:6}}>1 to 20 passengers</p>
-        <h1 className="font-display" style={{fontSize:'clamp(2.5rem,8vw,7rem)',lineHeight:0.88}}>OUR<br /><span style={{color:'var(--gold)'}}>FLEET</span></h1>
+        <h1 className="font-display" style={{fontSize:'clamp(2.5rem,8vw,7rem)',lineHeight:0.88}}>OUR{' '}<br /><span style={{color:'var(--gold)'}}>FLEET</span></h1>
         <p style={{color:'rgba(255,255,255,0.4)',maxWidth:460,lineHeight:1.8,marginTop:10,fontSize:'clamp(12px,1.8vw,15px)'}}>Seven vehicle types for every occasion. Well-maintained, clean, and driven personally by Jay.</p>
       </div>
     </section>
@@ -127,7 +128,7 @@ export default function FleetPage() {
     {/* CTA */}
     <section style={{padding:'clamp(40px,6vw,60px) 24px',textAlign:'center',background:'#0a0a0a',borderTop:'1px solid #1a1a1a'}}>
       <h2 className="font-display" style={{fontSize:'clamp(1.8rem,5vw,3.5rem)',marginBottom:10}}>NOT SURE WHICH?</h2>
-      <p style={{color:'rgba(255,255,255,0.3)',marginBottom:24,fontSize:'clamp(12px,1.8vw,13px)'}}>Tell Jay your group size and destination — he'll recommend the right vehicle instantly.</p>
+      <p style={{color:'rgba(255,255,255,0.3)',marginBottom:24,fontSize:'clamp(12px,1.8vw,13px)'}}>Tell Jay your group size and destination — he’ll recommend the right vehicle instantly.</p>
       <div style={{display:'flex',gap:10,justifyContent:'center',flexWrap:'wrap'}}>
         <a href="https://wa.me/12509868284?text=Hi Jay, I need help choosing the right vehicle." className="btn-primary">Ask Jay on WhatsApp</a>
         <a href="sms:+12509868284" className="btn-secondary">💬 Text</a>

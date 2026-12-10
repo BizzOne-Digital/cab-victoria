@@ -1,4 +1,5 @@
 'use client'
+import Breadcrumbs from '@/components/Breadcrumbs'
 import Image from 'next/image'
 
 const Tick = () => <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" strokeWidth="2.5" style={{flexShrink:0,marginTop:3}}><polyline points="20 6 9 17 4 12"/></svg>
@@ -37,13 +38,14 @@ export default function AboutPage() {
     {/* Hero */}
     <section style={{height:'clamp(240px,40vw,460px)',position:'relative',display:'flex',alignItems:'flex-end',paddingBottom:40,overflow:'hidden'}}>
       <div style={{position:'absolute',inset:0}}>
-        <Image src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=1600&q=85" alt="Jay" fill style={{objectFit:'cover',objectPosition:'center 40%'}} unoptimized priority />
+        <Image src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=1600&q=85" alt="Jay" fill style={{objectFit:'cover',objectPosition:'center 40%'}} sizes="100vw" priority />
         <div style={{position:'absolute',inset:0,background:'linear-gradient(0deg,rgba(0,0,0,0.96) 0%,rgba(0,0,0,0.4) 50%,rgba(0,0,0,0.1) 100%)'}} />
       </div>
       <div className="wrap page-hero" style={{position:'relative',zIndex:1,width:'100%'}}>
+        <Breadcrumbs crumbs={[{ name: 'About Jay', path: '/about' }]} />
         <div className="gold-bar" />
         <p style={{fontSize:10,fontWeight:700,letterSpacing:'0.14em',textTransform:'uppercase',color:'var(--gold)',marginBottom:6}}>The person behind the wheel</p>
-        <h1 className="font-display" style={{fontSize:'clamp(2.5rem,8vw,7rem)',lineHeight:0.88}}>ABOUT<br /><span style={{color:'var(--gold)'}}>JAY</span></h1>
+        <h1 className="font-display" style={{fontSize:'clamp(2.5rem,8vw,7rem)',lineHeight:0.88}}>ABOUT{' '}<br /><span style={{color:'var(--gold)'}}>JAY</span></h1>
         <p style={{color:'rgba(255,255,255,0.4)',maxWidth:420,lineHeight:1.8,marginTop:10,fontSize:'clamp(12px,1.8vw,15px)'}}>Personal, professional, and passionate about showing you the best of Victoria, BC.</p>
       </div>
     </section>
@@ -56,12 +58,12 @@ export default function AboutPage() {
             <div className="gold-bar" />
             <h2 className="font-display" style={{fontSize:'clamp(1.8rem,3vw,2.8rem)',lineHeight:0.95,marginBottom:6}}>JAYDEEP MOHAN</h2>
             <p style={{fontSize:11,color:'var(--gold)',letterSpacing:'0.08em',textTransform:'uppercase',marginBottom:22}}>Personal Driver · Victoria, BC</p>
-            <p style={{fontSize:'clamp(13px,1.8vw,14px)',color:'rgba(255,255,255,0.45)',lineHeight:1.9,marginBottom:14}}>Hi, I'm Jay — a dedicated personal driver based in Victoria, BC. I built 1Cab Victoria on a simple belief: every ride should feel safe, comfortable, and personal.</p>
+            <p style={{fontSize:'clamp(13px,1.8vw,14px)',color:'rgba(255,255,255,0.45)',lineHeight:1.9,marginBottom:14}}>Hi, I’m Jay — a dedicated personal driver based in Victoria, BC. I built BookaCab Victoria on a simple belief: every ride should feel safe, comfortable, and personal.</p>
             <p style={{fontSize:'clamp(13px,1.8vw,14px)',color:'rgba(255,255,255,0.45)',lineHeight:1.9,marginBottom:14}}>Whether you need a quick airport run, a stretch limousine for your wedding, a wheelchair-accessible vehicle, or a guided city tour — I handle it all with the same professionalism and care.</p>
-            <p style={{fontSize:'clamp(13px,1.8vw,14px)',color:'rgba(255,255,255,0.45)',lineHeight:1.9,marginBottom:26}}>Victoria is a city I know deeply, and I love sharing it with visitors. The tours I run aren't just rides — they're experiences tailored to what you want to see.</p>
+            <p style={{fontSize:'clamp(13px,1.8vw,14px)',color:'rgba(255,255,255,0.45)',lineHeight:1.9,marginBottom:26}}>Victoria is a city I know deeply, and I love sharing it with visitors. The tours I run aren’t just rides — they’re experiences tailored to what you want to see.</p>
             <div style={{display:'flex',gap:10,flexWrap:'wrap'}}>
               <a href="/contact#booking-form" className="btn-primary">Book with Jay</a>
-              <a href="https://www.google.com/maps/search/1cab+victoria" target="_blank" rel="noreferrer" className="btn-secondary">Leave a Review</a>
+              <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noreferrer" className="btn-secondary">Leave a Review</a>
             </div>
           </div>
 
@@ -142,12 +144,12 @@ export default function AboutPage() {
           </div>
 
           <div style={{background:'rgba(245,166,35,0.04)',border:'1px solid rgba(245,166,35,0.14)',padding:'clamp(20px,3.5vw,40px)',display:'flex',flexDirection:'column',gap:14}}>
-            <div style={{fontSize:50,color:'rgba(245,166,35,0.16)',fontFamily:'serif',lineHeight:0.8}}>"</div>
-            <blockquote className="font-display" style={{fontSize:'clamp(1.2rem,2.2vw,1.8rem)',lineHeight:1.2,color:'#e0e0e0'}}>"ASSURED SERVICE AT ALL TIMES"</blockquote>
+            <div style={{fontSize:50,color:'rgba(245,166,35,0.16)',fontFamily:'serif',lineHeight:0.8}}>“</div>
+            <blockquote className="font-display" style={{fontSize:'clamp(1.2rem,2.2vw,1.8rem)',lineHeight:1.2,color:'#e0e0e0'}}>“ASSURED SERVICE AT ALL TIMES”</blockquote>
             <div style={{width:36,height:1,background:'var(--gold)'}} />
-            <p style={{fontSize:10,color:'rgba(255,255,255,0.22)',letterSpacing:'0.1em',textTransform:'uppercase'}}>Jaydeep Mohan · 1Cab Victoria</p>
+            <p style={{fontSize:10,color:'rgba(255,255,255,0.22)',letterSpacing:'0.1em',textTransform:'uppercase'}}>Jaydeep Mohan · BookaCab Victoria</p>
             <div style={{display:'flex',gap:3}}>{[1,2,3,4,5].map(i=><Star key={i} />)}</div>
-            <a href="https://www.google.com/maps/search/1cab+victoria" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:11,padding:'10px 18px',width:'fit-content'}}>Leave a Google Review</a>
+            <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:11,padding:'10px 18px',width:'fit-content'}}>Leave a Google Review</a>
           </div>
         </div>
       </div>

@@ -1,4 +1,5 @@
 'use client'
+import Breadcrumbs from '@/components/Breadcrumbs'
 import { useState } from 'react'
 
 export default function ContactPage() {
@@ -64,9 +65,10 @@ export default function ContactPage() {
     <section style={{paddingTop:'clamp(90px,14vw,140px)',paddingBottom:'clamp(32px,5vw,48px)',background:'linear-gradient(180deg,#0f0f0f 0%,#0a0a0a 100%)',borderBottom:'1px solid #1a1a1a',position:'relative',overflow:'hidden'}}>
       <div style={{position:'absolute',top:0,right:0,width:'50%',height:'100%',background:'radial-gradient(circle at top right,rgba(245,166,35,0.04) 0%,transparent 60%)',pointerEvents:'none'}} />
       <div className="wrap">
+        <Breadcrumbs crumbs={[{ name: 'Contact', path: '/contact' }]} />
         <div className="gold-bar" />
         <p style={{fontSize:10,fontWeight:700,letterSpacing:'0.14em',textTransform:'uppercase',color:'var(--gold)',marginBottom:6}}>Get in touch</p>
-        <h1 className="font-display" style={{fontSize:'clamp(2.5rem,8vw,6rem)',lineHeight:0.88,marginBottom:10}}>CONTACT<br /><span style={{color:'var(--gold)'}}>JAY</span></h1>
+        <h1 className="font-display" style={{fontSize:'clamp(2.5rem,8vw,6rem)',lineHeight:0.88,marginBottom:10}}>CONTACT{' '}<br /><span style={{color:'var(--gold)'}}>JAY TO BOOK</span></h1>
         <p style={{color:'rgba(255,255,255,0.38)',maxWidth:420,lineHeight:1.8,fontSize:'clamp(12px,1.8vw,15px)'}}>For pricing, availability, or to book. Jay responds personally — usually within minutes.</p>
       </div>
     </section>
@@ -101,8 +103,7 @@ export default function ContactPage() {
               <p style={{fontSize:'clamp(11px,1.5vw,12px)',color:'rgba(255,255,255,0.3)',lineHeight:1.7,marginBottom:14}}>Had a great experience? Help other travellers find BookaCab Victoria.</p>
               <div style={{display:'flex',gap:8,flexWrap:'wrap'}}>
                 <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:11,padding:'9px 18px'}}>⭐ Google ↗</a>
-                <a href="https://www.tripadvisor.com" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:11,padding:'9px 18px'}}>Trip Advisor ↗</a>
-                <a href="https://www.viator.com" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:11,padding:'9px 18px'}}>Viator ↗</a>
+                {/* TripAdvisor / Viator hidden until BookaCab's own listing URLs are confirmed by the client */}
               </div>
             </div>
           </div>
@@ -171,7 +172,7 @@ export default function ContactPage() {
               {isToday && (
                 <div style={{background:'rgba(245,166,35,0.07)',border:'1px solid rgba(245,166,35,0.25)',borderRadius:2,padding:'13px 15px',marginBottom:12}}>
                   <p style={{fontSize:11,fontWeight:700,color:'var(--gold)',marginBottom:5}}>⚡ Same-day booking!</p>
-                  <p style={{fontSize:'clamp(11px,1.5vw,12px)',color:'rgba(255,255,255,0.38)',lineHeight:1.6,marginBottom:9}}>For today's rides, text or call Jay for the fastest response:</p>
+                  <p style={{fontSize:'clamp(11px,1.5vw,12px)',color:'rgba(255,255,255,0.38)',lineHeight:1.6,marginBottom:9}}>For today’s rides, text or call Jay for the fastest response:</p>
                   <div style={{display:'flex',gap:7,flexWrap:'wrap'}}>
                     <a href="sms:+12509868284" style={{fontSize:10,fontWeight:700,padding:'6px 12px',background:'#1a1a1a',color:'#ccc',border:'1px solid #333',textDecoration:'none',borderRadius:2,letterSpacing:'0.05em',textTransform:'uppercase'}}>💬 Text</a>
                     <a href="tel:+12509868284" style={{fontSize:10,fontWeight:700,padding:'6px 12px',background:'var(--gold)',color:'#000',textDecoration:'none',borderRadius:2,letterSpacing:'0.05em',textTransform:'uppercase'}}>📞 Call</a>
@@ -203,10 +204,35 @@ export default function ContactPage() {
               >
                 {status === 'sending' ? 'Sending...' : '✉ Send Enquiry'}
               </button>
-              <p style={{textAlign:'center',fontSize:10,color:'#333',marginTop:8}}>Your enquiry goes straight to Jay's email. He will reply with pricing.</p>
+              <p style={{textAlign:'center',fontSize:10,color:'#333',marginTop:8}}>Your enquiry goes straight to Jay’s email. He will reply with pricing.</p>
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    {/* ── Ways to book / Service area / FAQs ── */}
+    <section style={{background:'#080808',padding:'clamp(36px,5vw,60px) 0',borderTop:'1px solid #1a1a1a'}}>
+      <div className="wrap" style={{maxWidth:880}}>
+        <h2 className="font-display" style={{fontSize:'clamp(1.5rem,3.5vw,2.4rem)',marginBottom:10}}>Ways to Book</h2>
+        <p style={{fontSize:14,color:'rgba(255,255,255,0.5)',lineHeight:1.8,marginBottom:32}}>
+          Text, WhatsApp or call Jay at <a href="tel:+12509868284" style={{color:'var(--gold)'}}>+1 (250) 986-8284</a>, email <a href="mailto:1cab.victoria@gmail.com" style={{color:'var(--gold)'}}>1cab.victoria@gmail.com</a>, or use the form above. Text 2 to 3 hours ahead with your pickup location, date, time, number of passengers and bags, and where you are going.
+        </p>
+        <h2 className="font-display" style={{fontSize:'clamp(1.5rem,3.5vw,2.4rem)',marginBottom:10}}>Service Area</h2>
+        <p style={{fontSize:14,color:'rgba(255,255,255,0.5)',lineHeight:1.8,marginBottom:32}}>
+          BookaCab serves Victoria and Greater Victoria, BC, including <a href="/airport-ferry-transfers" style={{color:'var(--gold)'}}>Victoria International Airport (YYJ) and the BC Ferries terminals</a>. Longer trips to Vancouver, Whistler, Nanaimo, Tofino and Port Hardy are available on request.
+        </p>
+        <h2 className="font-display" style={{fontSize:'clamp(1.5rem,3.5vw,2.4rem)',marginBottom:10}}>FAQs</h2>
+        {[
+          {q:'How quickly does Jay reply?',a:'Jay replies personally, usually within minutes. Text or WhatsApp is the fastest way to reach him.'},
+          {q:'How do I get a price?',a:'Send your pickup point, destination, date, time and number of passengers. Jay will reply with pricing and availability.'},
+          {q:'Do you have a wheelchair accessible vehicle?',a:'Yes. A wheelchair accessible van with a rear ramp is available for every service.'},
+        ].map(f=>(
+          <div key={f.q} style={{borderTop:'1px solid #1a1a1a',padding:'14px 0'}}>
+            <h3 style={{fontSize:15,fontWeight:700,color:'#e8e8e8',marginBottom:6}}>{f.q}</h3>
+            <p style={{fontSize:14,color:'rgba(255,255,255,0.5)',lineHeight:1.8}}>{f.a}</p>
+          </div>
+        ))}
       </div>
     </section>
     </>
