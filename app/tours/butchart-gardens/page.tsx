@@ -3,7 +3,7 @@ import { pageMeta } from '@/lib/seo'
 
 export const metadata = pageMeta(
   '/tours/butchart-gardens',
-  'Private Butchart Gardens Tour from Victoria | BookaCab',
+  'Private Butchart Gardens Tour from Victoria | Book A Cab',
   'Visit Butchart Gardens with a private driver from Victoria: hotel or cruise pickup, your own schedule and a comfortable ride. Book with Jay.',
 )
 

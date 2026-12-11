@@ -81,7 +81,7 @@ export default function Home() {
           </div>
 
           <h1 style={{fontSize:'clamp(14px,2.2vw,18px)',fontWeight:700,letterSpacing:'0.04em',color:'rgba(255,255,255,0.85)',marginBottom:12}}>
-            Private Driver &amp; Airport Transfers in Victoria, BC
+            Book A Cab Victoria: Private Driver &amp; Airport Transfers
           </h1>
           <p className="font-display" style={{fontSize:'clamp(2.8rem,10vw,7rem)',lineHeight:0.9,marginBottom:20}}>
             RIDE IN{' '}<br />
@@ -90,11 +90,12 @@ export default function Home() {
           </p>
 
           <p style={{fontSize:'clamp(13px,2vw,16px)',color:'rgba(255,255,255,0.5)',lineHeight:1.8,maxWidth:480,marginBottom:28}}>
-            Your ride across Victoria — airport pickups, city tours, long trips, and wheelchair accessible vans. 1 to 20 passengers. Jay drives personally.
+            Book A Cab Victoria is a private driver service in Victoria, BC, run by Jay: airport pickups, city tours, long trips and wheelchair accessible vans. 1 to 20 passengers. Jay drives personally.
           </p>
 
           <div className="h-btns" style={{marginBottom:32}}>
-            <a href="sms:+12509868284" className="btn-primary">💬 Text Us</a>
+            <a href="tel:+12509868284" className="btn-primary">📞 Book a Cab</a>
+            <a href="sms:+12509868284" className="btn-secondary">💬 Text Us</a>
             <a href="mailto:1cab.victoria@gmail.com" className="btn-secondary">✉ Email</a>
             <a href="https://wa.me/12509868284" className="btn-secondary"><WA /> WhatsApp</a>
           </div>
@@ -304,7 +305,7 @@ export default function Home() {
             <p style={{fontSize:10,fontWeight:700,letterSpacing:'0.1em',textTransform:'uppercase',color:'rgba(255,255,255,0.25)',marginBottom:12}}>Leave a Review</p>
             <div style={{display:'flex',gap:8,justifyContent:'center',flexWrap:'wrap'}}>
               <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:10,padding:'8px 14px'}}>⭐ Google</a>
-              {/* TripAdvisor / Viator hidden until BookaCab's own listing URLs are confirmed by the client */}
+              {/* TripAdvisor / Viator hidden until Book A Cab's own listing URLs are confirmed by the client */}
             </div>
           </div>
         </div>

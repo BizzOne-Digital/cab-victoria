@@ -9,17 +9,17 @@ const bebas = Bebas_Neue({ weight: '400', subsets: ['latin'], display: 'swap', v
 const outfit = Outfit({ weight: ['300', '400', '500', '600', '700'], subsets: ['latin'], display: 'swap', variable: '--font-outfit' })
 
 const SITE = 'https://www.bookacab.ca'
-const HOME_TITLE = 'Private Driver & Airport Transfers Victoria BC | BookaCab'
+const HOME_TITLE = 'Book A Cab Victoria | Private Driver & Airport Transfers'
 const HOME_DESC =
-  'Book Jay for airport and ferry transfers, wheelchair accessible rides, private tours and limo service in Victoria, BC. Call, text or WhatsApp to book.'
+  'Book A Cab Victoria: private driver for airport and ferry transfers, wheelchair accessible rides, tours and limo service. Call, text or WhatsApp Jay.'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: { default: HOME_TITLE, template: '%s | BookaCab' },
+  title: { absolute: HOME_TITLE },
   description: HOME_DESC,
   alternates: { canonical: '/' },
   openGraph: {
-    siteName: 'BookaCab Victoria',
+    siteName: 'Book A Cab Victoria',
     locale: 'en_CA',
     type: 'website',
     url: '/',
@@ -35,7 +35,8 @@ const jsonLd = {
     {
       '@type': 'TaxiService',
       '@id': `${SITE}/#business`,
-      name: 'BookaCab Victoria',
+      name: 'Book A Cab Victoria',
+      alternateName: ['Book A Cab', 'BookaCab', 'bookacab.ca'],
       url: SITE,
       image: `${SITE}/opengraph-image`,
       email: '1cab.victoria@gmail.com',
@@ -48,7 +49,8 @@ const jsonLd = {
       '@type': 'WebSite',
       '@id': `${SITE}/#website`,
       url: SITE,
-      name: 'BookaCab Victoria',
+      name: 'Book A Cab Victoria',
+      alternateName: ['Book A Cab', 'BookaCab', 'bookacab.ca'],
       publisher: { '@id': `${SITE}/#business` },
     },
   ],

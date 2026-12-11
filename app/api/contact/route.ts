@@ -21,7 +21,7 @@ export async function POST(req: NextRequest) {
     const htmlBody = `
       <div style="font-family:Arial,sans-serif;max-width:600px;margin:0 auto;padding:20px;background:#f9f9f9;border-radius:8px;">
         <div style="background:#1a1a1a;color:#f5a623;padding:16px 20px;border-radius:6px 6px 0 0;text-align:center;">
-          <h2 style="margin:0;font-size:20px;">New Booking Enquiry — BookaCab</h2>
+          <h2 style="margin:0;font-size:20px;">New Booking Enquiry — Book A Cab</h2>
         </div>
         <div style="background:#fff;padding:20px;border:1px solid #e0e0e0;border-radius:0 0 6px 6px;">
           <table style="width:100%;border-collapse:collapse;">
@@ -33,12 +33,12 @@ export async function POST(req: NextRequest) {
             <tr><td style="padding:10px 8px;font-weight:bold;color:#333;vertical-align:top;">Message</td><td style="padding:10px 8px;color:#555;">${message || 'No message'}</td></tr>
           </table>
         </div>
-        <p style="text-align:center;color:#999;font-size:11px;margin-top:14px;">Sent from BookaCab Victoria website contact form</p>
+        <p style="text-align:center;color:#999;font-size:11px;margin-top:14px;">Sent from Book A Cab Victoria website contact form</p>
       </div>
     `
 
     await transporter.sendMail({
-      from: `"BookaCab Website" <${process.env.GMAIL_USER}>`,
+      from: `"Book A Cab Website" <${process.env.GMAIL_USER}>`,
       to: process.env.GMAIL_USER,
       replyTo: `"${name}" <${process.env.GMAIL_USER}>`,
       subject: `New Booking: ${service} — ${name}`,

@@ -38,7 +38,7 @@ export default function FleetPage() {
     {/* Hero */}
     <section style={{height:'clamp(240px,40vw,460px)',position:'relative',display:'flex',alignItems:'flex-end',paddingBottom:40,overflow:'hidden'}}>
       <div style={{position:'absolute',inset:0}}>
-        <Image src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=1600&q=85" alt="BookaCab vehicle fleet in Victoria BC" fill style={{objectFit:'cover',objectPosition:'center 60%'}} sizes="100vw" priority />
+        <Image src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=1600&q=85" alt="Book A Cab vehicle fleet in Victoria BC" fill style={{objectFit:'cover',objectPosition:'center 60%'}} sizes="100vw" priority />
         <div style={{position:'absolute',inset:0,background:'linear-gradient(0deg,rgba(0,0,0,0.94) 0%,rgba(0,0,0,0.35) 55%,rgba(0,0,0,0.1) 100%)'}} />
       </div>
       <div className="wrap page-hero" style={{position:'relative',zIndex:1,width:'100%'}}>

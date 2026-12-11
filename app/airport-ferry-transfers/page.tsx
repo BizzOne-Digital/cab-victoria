@@ -3,7 +3,7 @@ import { pageMeta } from '@/lib/seo'
 
 export const metadata = pageMeta(
   '/airport-ferry-transfers',
-  'Victoria Airport Transfer & Ferry Pickup | BookaCab',
+  'Victoria Airport Transfer & Ferry Pickup | Book A Cab',
   'Pre-booked private rides between Victoria Airport (YYJ), Swartz Bay ferry and your hotel or home. Luggage help, 1 to 20 passengers. Book with Jay.',
   true,
 )
@@ -23,7 +23,7 @@ export default function Page() {
       message="Hi Jay, I need an airport / ferry transfer."
       intro={[
         'Pre-booked private rides between Victoria International Airport (YYJ), the BC Ferries terminals and your hotel, home or cruise. Jay tracks your flight, meets you with a name board and helps with your bags, so your trip in Victoria starts calm and on time.',
-        'BookaCab is not a dispatch company. When you book an airport or ferry transfer, you talk to Jay and Jay drives you. There is no app to download and no waiting in a taxi line after a long flight. Send your details once and your ride is ready when you land or when your ferry docks.',
+        'Book A Cab is not a dispatch company. When you book an airport or ferry transfer, you talk to Jay and Jay drives you. There is no app to download and no waiting in a taxi line after a long flight. Send your details once and your ride is ready when you land or when your ferry docks.',
         'We cover early morning departures and late-night arrivals, solo travellers and large groups. With vehicles for 1 to 20 passengers, families with car seats and luggage, sports teams and wedding guests can all travel together in one vehicle.',
       ]}
       sections={[
@@ -57,7 +57,7 @@ export default function Page() {
           ],
         },
         {
-          h2: 'Why Book Your Airport Ride with BookaCab',
+          h2: 'Why Book Your Airport Ride with Book A Cab',
           items: [
             { text: 'The same driver from booking to drop-off: you deal with Jay, not a call centre.' },
             { text: 'Pre-booked rides, so there is no waiting for a taxi or a ride-share at YYJ.' },

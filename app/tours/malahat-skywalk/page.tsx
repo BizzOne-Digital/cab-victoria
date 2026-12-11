@@ -3,7 +3,7 @@ import { pageMeta } from '@/lib/seo'
 
 export const metadata = pageMeta(
   '/tours/malahat-skywalk',
-  'Malahat SkyWalk Tour from Victoria | BookaCab',
+  'Malahat SkyWalk Tour from Victoria | Book A Cab',
   'Private ride from Victoria to the Malahat SkyWalk and nearby sights, with a flexible schedule and pickup from your hotel or home. Book with Jay.',
 )
 

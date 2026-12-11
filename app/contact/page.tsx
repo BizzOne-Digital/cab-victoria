@@ -69,7 +69,7 @@ export default function ContactPage() {
         <div className="gold-bar" />
         <p style={{fontSize:10,fontWeight:700,letterSpacing:'0.14em',textTransform:'uppercase',color:'var(--gold)',marginBottom:6}}>Get in touch</p>
         <h1 className="font-display" style={{fontSize:'clamp(2.5rem,8vw,6rem)',lineHeight:0.88,marginBottom:10}}>CONTACT{' '}<br /><span style={{color:'var(--gold)'}}>JAY TO BOOK</span></h1>
-        <p style={{color:'rgba(255,255,255,0.38)',maxWidth:420,lineHeight:1.8,fontSize:'clamp(12px,1.8vw,15px)'}}>For pricing, availability, or to book. Jay responds personally — usually within minutes.</p>
+        <p style={{color:'rgba(255,255,255,0.38)',maxWidth:420,lineHeight:1.8,fontSize:'clamp(12px,1.8vw,15px)'}}>Book a cab in Victoria with Book A Cab Victoria. For pricing, availability, or to book, Jay responds personally — usually within minutes.</p>
       </div>
     </section>
 
@@ -100,10 +100,10 @@ export default function ContactPage() {
             {/* Review section */}
             <div style={{marginTop:20,background:'rgba(66,133,244,0.05)',border:'1px solid rgba(66,133,244,0.18)',padding:'18px',borderRadius:2}}>
               <p style={{fontSize:10,fontWeight:700,letterSpacing:'0.1em',textTransform:'uppercase',color:'#4285F4',marginBottom:7}}>⭐ Leave a Review</p>
-              <p style={{fontSize:'clamp(11px,1.5vw,12px)',color:'rgba(255,255,255,0.3)',lineHeight:1.7,marginBottom:14}}>Had a great experience? Help other travellers find BookaCab Victoria.</p>
+              <p style={{fontSize:'clamp(11px,1.5vw,12px)',color:'rgba(255,255,255,0.3)',lineHeight:1.7,marginBottom:14}}>Had a great experience? Help other travellers find Book A Cab Victoria.</p>
               <div style={{display:'flex',gap:8,flexWrap:'wrap'}}>
                 <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:11,padding:'9px 18px'}}>⭐ Google ↗</a>
-                {/* TripAdvisor / Viator hidden until BookaCab's own listing URLs are confirmed by the client */}
+                {/* TripAdvisor / Viator hidden until Book A Cab's own listing URLs are confirmed by the client */}
               </div>
             </div>
           </div>
@@ -220,7 +220,7 @@ export default function ContactPage() {
         </p>
         <h2 className="font-display" style={{fontSize:'clamp(1.5rem,3.5vw,2.4rem)',marginBottom:10}}>Service Area</h2>
         <p style={{fontSize:14,color:'rgba(255,255,255,0.5)',lineHeight:1.8,marginBottom:32}}>
-          BookaCab serves Victoria and Greater Victoria, BC, including <a href="/airport-ferry-transfers" style={{color:'var(--gold)'}}>Victoria International Airport (YYJ) and the BC Ferries terminals</a>. Longer trips to Vancouver, Whistler, Nanaimo, Tofino and Port Hardy are available on request.
+          Book A Cab serves Victoria and Greater Victoria, BC, including <a href="/airport-ferry-transfers" style={{color:'var(--gold)'}}>Victoria International Airport (YYJ) and the BC Ferries terminals</a>. Longer trips to Vancouver, Whistler, Nanaimo, Tofino and Port Hardy are available on request.
         </p>
         <h2 className="font-display" style={{fontSize:'clamp(1.5rem,3.5vw,2.4rem)',marginBottom:10}}>FAQs</h2>
         {[

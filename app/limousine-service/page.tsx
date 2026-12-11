@@ -3,7 +3,7 @@ import { pageMeta } from '@/lib/seo'
 
 export const metadata = pageMeta(
   '/limousine-service',
-  'Limo Service Victoria BC | Stretch Limousine | BookaCab',
+  'Limo Service Victoria BC | Stretch Limousine | Book A Cab',
   'Stretch limousine in Victoria, BC for weddings, proms, birthdays, nights out and airport arrivals. Professional driver and a memorable ride.',
   true,
 )
@@ -23,7 +23,7 @@ export default function Page() {
       message="Hi Jay, I'm interested in the stretch limousine."
       intro={[
         'Book a stretch limousine in Victoria, BC for weddings, proms, anniversaries, birthdays, nights out and VIP airport arrivals. Premium interior, a privacy screen, a drinks console and a professional driver who makes sure you arrive on time and in style.',
-        'With BookaCab, the person you book with is the person who drives. Jay plans your timing and route with you, so the limo is where you need it for the ceremony, the photos and the party, without any back-and-forth with a dispatcher.',
+        'With Book A Cab, the person you book with is the person who drives. Jay plans your timing and route with you, so the limo is where you need it for the ceremony, the photos and the party, without any back-and-forth with a dispatcher.',
         'Limousine dates fill up quickly in prom season and during summer weddings, so we recommend booking as early as you can.',
       ]}
       sections={[
@@ -53,7 +53,7 @@ export default function Page() {
           ],
         },
         {
-          h2: 'Why Book with BookaCab',
+          h2: 'Why Book with Book A Cab',
           items: [
             { text: 'One driver from booking to drop-off: you speak to Jay directly.' },
             { text: 'Timing planned around your day, including photo stops.' },

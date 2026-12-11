@@ -3,7 +3,7 @@ import { pageMeta } from '@/lib/seo'
 
 export const metadata = pageMeta(
   '/tours/cowichan-valley-wine-tour',
-  'Cowichan Valley Wine Tour from Victoria | BookaCab',
+  'Cowichan Valley Wine Tour from Victoria | Book A Cab',
   'Wineries, cideries and craft distilleries in the Cowichan Valley with a private driver from Victoria. Relax and enjoy; Jay drives. Book your tour.',
 )
 

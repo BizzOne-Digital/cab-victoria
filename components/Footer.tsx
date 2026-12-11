@@ -14,7 +14,7 @@ export default function Footer() {
       <div className="wrap">
         <div className="footer-g">
           <div>
-            <div className="font-display" style={{fontSize:'1.8rem',color:'var(--gold)',marginBottom:8}}>BOOKACAB</div>
+            <div className="font-display" style={{fontSize:'1.8rem',color:'var(--gold)',marginBottom:8}}>BOOK A CAB</div>
             <p style={{fontSize:12,color:'#3a3a3a',lineHeight:1.8}}>Assured service at all times.<br />Victoria, BC, Canada</p>
             <p style={{fontSize:11,color:'#2a2a2a',marginTop:8,lineHeight:1.7}}>Text 2–3 hrs ahead with pickup location, date/time & destination</p>
           </div>
@@ -55,7 +55,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="footer-bot" style={{borderTop:'1px solid #111',paddingTop:18}}>
-          <span style={{fontSize:11,color:'#252525'}}>© {new Date().getFullYear()} BookaCab Victoria · Jaydeep Mohan</span>
+          <span style={{fontSize:11,color:'#252525'}}>© {new Date().getFullYear()} Book A Cab Victoria · Jaydeep Mohan · Serving Victoria, BC · +1 (250) 986-8284</span>
           <span style={{fontSize:11,color:'#252525'}}>Serving Victoria and Greater Victoria, BC</span>
         </div>
       </div>

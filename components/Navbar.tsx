@@ -101,9 +101,10 @@ export default function Navbar() {
         {/* Main nav */}
         <nav style={{maxWidth:1200,margin:'0 auto',padding:'0 24px',display:'flex',alignItems:'center',justifyContent:'space-between',height:60}}>
           <Link href="/" style={{textDecoration:'none'}}>
-            <div className="nb-logo font-display" style={{fontSize:'1.7rem',color:'var(--gold)',lineHeight:1,letterSpacing:'0.04em'}}>
-              BOOKACAB 
+            <div className="nb-logo font-display" role="img" aria-label="Book A Cab Victoria logo" style={{fontSize:'1.7rem',color:'var(--gold)',lineHeight:1,letterSpacing:'0.04em'}}>
+              BOOK A CAB
             </div>
+            <div style={{fontSize:9,fontWeight:600,letterSpacing:'0.12em',textTransform:'uppercase',color:'rgba(255,255,255,0.55)',marginTop:2}}>Book A Cab Victoria</div>
           </Link>
 
           {/* Desktop links */}

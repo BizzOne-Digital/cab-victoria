@@ -58,7 +58,7 @@ export default function AboutPage() {
             <div className="gold-bar" />
             <h2 className="font-display" style={{fontSize:'clamp(1.8rem,3vw,2.8rem)',lineHeight:0.95,marginBottom:6}}>JAYDEEP MOHAN</h2>
             <p style={{fontSize:11,color:'var(--gold)',letterSpacing:'0.08em',textTransform:'uppercase',marginBottom:22}}>Personal Driver · Victoria, BC</p>
-            <p style={{fontSize:'clamp(13px,1.8vw,14px)',color:'rgba(255,255,255,0.45)',lineHeight:1.9,marginBottom:14}}>Hi, I’m Jay — a dedicated personal driver based in Victoria, BC. I built BookaCab Victoria on a simple belief: every ride should feel safe, comfortable, and personal.</p>
+            <p style={{fontSize:'clamp(13px,1.8vw,14px)',color:'rgba(255,255,255,0.45)',lineHeight:1.9,marginBottom:14}}>Hi, I’m Jay — a dedicated personal driver based in Victoria, BC. I built Book A Cab Victoria on a simple belief: every ride should feel safe, comfortable, and personal.</p>
             <p style={{fontSize:'clamp(13px,1.8vw,14px)',color:'rgba(255,255,255,0.45)',lineHeight:1.9,marginBottom:14}}>Whether you need a quick airport run, a stretch limousine for your wedding, a wheelchair-accessible vehicle, or a guided city tour — I handle it all with the same professionalism and care.</p>
             <p style={{fontSize:'clamp(13px,1.8vw,14px)',color:'rgba(255,255,255,0.45)',lineHeight:1.9,marginBottom:26}}>Victoria is a city I know deeply, and I love sharing it with visitors. The tours I run aren’t just rides — they’re experiences tailored to what you want to see.</p>
             <div style={{display:'flex',gap:10,flexWrap:'wrap'}}>
@@ -147,7 +147,7 @@ export default function AboutPage() {
             <div style={{fontSize:50,color:'rgba(245,166,35,0.16)',fontFamily:'serif',lineHeight:0.8}}>“</div>
             <blockquote className="font-display" style={{fontSize:'clamp(1.2rem,2.2vw,1.8rem)',lineHeight:1.2,color:'#e0e0e0'}}>“ASSURED SERVICE AT ALL TIMES”</blockquote>
             <div style={{width:36,height:1,background:'var(--gold)'}} />
-            <p style={{fontSize:10,color:'rgba(255,255,255,0.22)',letterSpacing:'0.1em',textTransform:'uppercase'}}>Jaydeep Mohan · BookaCab Victoria</p>
+            <p style={{fontSize:10,color:'rgba(255,255,255,0.22)',letterSpacing:'0.1em',textTransform:'uppercase'}}>Jaydeep Mohan · Book A Cab Victoria</p>
             <div style={{display:'flex',gap:3}}>{[1,2,3,4,5].map(i=><Star key={i} />)}</div>
             <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:11,padding:'10px 18px',width:'fit-content'}}>Leave a Google Review</a>
           </div>

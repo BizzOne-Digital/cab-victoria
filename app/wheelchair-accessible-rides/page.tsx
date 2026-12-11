@@ -3,7 +3,7 @@ import { pageMeta } from '@/lib/seo'
 
 export const metadata = pageMeta(
   '/wheelchair-accessible-rides',
-  'Wheelchair Accessible Taxi Victoria BC | BookaCab',
+  'Wheelchair Accessible Taxi Victoria BC | Book A Cab',
   'Pre-book a wheelchair accessible van with ramp in Victoria, BC for appointments, airport trips and outings. Friendly, patient driver. Call or text Jay.',
   true,
 )
@@ -19,12 +19,12 @@ export default function Page() {
       eyebrow="Ramp van · Tie-downs · Pre-booked"
       h1="Wheelchair Accessible Rides in Victoria"
       heroImg="/services/wheelchair-van.jpg"
-      heroAlt="BookaCab wheelchair accessible van with rear ramp in Victoria BC"
+      heroAlt="Book A Cab wheelchair accessible van with rear ramp in Victoria BC"
       message="Hi Jay, I need a wheelchair accessible ride."
       intro={[
         'Pre-book a wheelchair accessible van in Victoria, BC with a rear ramp, secure tie-downs and a patient, trained driver. Jay helps you on and off the ramp and makes sure you are secure before every trip, whether it is a medical appointment, an airport run or a day out.',
-        'Many people in Victoria find that an accessible taxi is not always available when they need one. With BookaCab you book ahead and the same driver, Jay, comes to you. You can tell him exactly what you need once, and he will plan the ride around it.',
-        'The wheelchair accessible van is available for every BookaCab service: local rides, airport and ferry transfers, city tours and longer trips. It carries up to 4 passengers plus a wheelchair, so a family member or caregiver can ride along.',
+        'Many people in Victoria find that an accessible taxi is not always available when they need one. With Book A Cab you book ahead and the same driver, Jay, comes to you. You can tell him exactly what you need once, and he will plan the ride around it.',
+        'The wheelchair accessible van is available for every Book A Cab service: local rides, airport and ferry transfers, city tours and longer trips. It carries up to 4 passengers plus a wheelchair, so a family member or caregiver can ride along.',
       ]}
       sections={[
         {
@@ -54,7 +54,7 @@ export default function Page() {
           ],
         },
         {
-          h2: 'Why Book with BookaCab',
+          h2: 'Why Book with Book A Cab',
           items: [
             { text: 'Pre-booked, so the van is ready for you at the time you need it.' },
             { text: 'The same driver from booking to drop-off: Jay answers your call and drives you.' },
@@ -76,7 +76,7 @@ export default function Page() {
         { q: 'What types of wheelchairs can the van take?', a: 'The van has a rear ramp and tie-downs for all wheelchair types. Please tell Jay the type and size of your chair or scooter when you book so he can prepare.' },
         { q: 'Can a caregiver or family member ride with me?', a: 'Yes. The accessible van carries up to 4 passengers plus a wheelchair.' },
         { q: 'How far ahead should I book?', a: 'Please book at least 2 to 3 hours ahead. For regular appointments you can book your rides in advance with Jay.' },
-        { q: 'Can I use the accessible van for an airport transfer or a tour?', a: 'Yes. The wheelchair accessible van is available for every BookaCab service, including airport and ferry transfers and private city tours.' },
+        { q: 'Can I use the accessible van for an airport transfer or a tour?', a: 'Yes. The wheelchair accessible van is available for every Book A Cab service, including airport and ferry transfers and private city tours.' },
         { q: 'Will the driver help me board?', a: 'Yes. Jay is trained to assist with the ramp and secures your wheelchair with tie-downs before the ride starts.' },
       ]}
       related={[

@@ -14,13 +14,13 @@ export function pageMeta(path: string, title: string, description: string, ownOg
     description,
     alternates: { canonical: path },
     openGraph: {
-      siteName: 'BookaCab Victoria',
+      siteName: 'Book A Cab Victoria',
       locale: 'en_CA',
       type: 'website',
       url: path,
       title,
       description,
-      ...(ownOgImage ? {} : { images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'BookaCab Victoria' }] }),
+      ...(ownOgImage ? {} : { images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'Book A Cab Victoria' }] }),
     },
     twitter: { card: 'summary_large_image', title, description },
   }
