@@ -10,7 +10,7 @@ const Star = () => <svg width="15" height="15" viewBox="0 0 24 24" fill="var(--g
 const svcs = [
   {title:'Airport & Ferry Transfer',sub:'Send your flight details for Victoria Airport (YYJ). We track your flight.',img:'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80',href:'/airport-ferry-transfers'},
   {title:'Victoria City Tours',sub:'1 hour, 2 hours, 3 hours, 4 hours or Full day. You pick the time.',img:'/tours/inner-harbour-day.webp',href:'/tours'},
-  {title:'Outstation Trips',sub:'Vancouver, Whistler, Nanaimo, Tofino, Port Hardy & more.',img:'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=800&q=80',href:'/services#outstation-trips'},
+  {title:'Outstation Trips',sub:'Vancouver, Whistler, Nanaimo, Tofino, Port Hardy, Port Alberni, Hope, Bamfield, Duncan, Langley & more.',img:'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=800&q=80',href:'/services#outstation-trips'},
   {title:'Cowichan Valley Wine / Cider / Distillery & Craft Spirits Tour',sub:'4–6 hours. Taste the best of Cowichan Valley.',img:'https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=800&q=80',href:'/tours/cowichan-valley-wine-tour'},
   {title:'Malahat Skywalk & Castle Tour',sub:'4–5 hours. Walk above treetops & visit a castle.',img:'/services/malahat-tour.jpg',href:'/tours/malahat-skywalk'},
 ]
@@ -21,8 +21,9 @@ const fleetItems = [
   {n:'Red Passenger Van',img:'/vehicles/red-van-6pax.jpg'},
   {n:'20-Pax Bus',img:'/vehicles/bus-20pax.jpg'},
   {n:'Stretch Limo',img:'/vehicles/limo-8pax.webp'},
-  {n:'High Roof Van',img:'/vehicles/transit-van.jpg'},
-  {n:'Town Car',img:'https://images.unsplash.com/photo-1555215695-3004980ad54e?w=400&q=70'},
+  {n:'High Roof Van',img:'/vehicles/14pes.jpg'},
+  {n:'Town Car',img:'/vehicles/Towncar.jpg'},
+  {n:'Luxury SUV',img:'/vehicles/escalade-suv.jpg'},
 ]
 
 const ticker = ['Wheelchair Accessible Van','Electric Cars','Red Passenger Van','High Roof Transit Van','20-Pax Bus','Town Car','Stretch Limo']
@@ -94,9 +95,9 @@ export default function Home() {
           </p>
 
           <div className="h-btns" style={{marginBottom:32}}>
-            <a href="tel:+12509868284" className="btn-primary">📞 Book a Cab</a>
+            <a href="mailto:1cab.victoria@gmail.com?subject=Book a Cab" className="btn-primary">✉ Email to Book a Cab</a>
             <a href="sms:+12509868284" className="btn-secondary">💬 Text Us</a>
-            <a href="mailto:1cab.victoria@gmail.com" className="btn-secondary">✉ Email</a>
+            <a href="tel:+12509868284" className="btn-secondary">📞 Call</a>
             <a href="https://wa.me/12509868284" className="btn-secondary"><WA /> WhatsApp</a>
           </div>
 
@@ -142,9 +143,9 @@ export default function Home() {
               ))}
             </div>
             <div style={{display:'flex',gap:8,flexWrap:'wrap'}}>
-              <a href="sms:+12509868284?body=Hi Jay, I need a wheelchair accessible ride." className="btn-primary" style={{fontSize:12,padding:'10px 20px'}}>💬 Text Jay</a>
+              <a href="mailto:1cab.victoria@gmail.com?subject=Wheelchair Accessible Ride" className="btn-primary" style={{fontSize:12,padding:'10px 20px'}}>✉ Email Jay</a>
+              <a href="sms:+12509868284?body=Hi Jay, I need a wheelchair accessible ride." className="btn-secondary" style={{fontSize:12,padding:'10px 20px'}}>💬 Text Jay</a>
               <a href="https://wa.me/12509868284?text=Hi Jay, I need a wheelchair accessible ride." className="btn-secondary" style={{fontSize:12,padding:'10px 20px'}}>WhatsApp</a>
-              <a href="mailto:1cab.victoria@gmail.com?subject=Wheelchair Accessible Ride" className="btn-secondary" style={{fontSize:12,padding:'10px 20px'}}>✉ Email</a>
               <Link href="/wheelchair-accessible-rides" className="btn-secondary" style={{fontSize:12,padding:'10px 20px'}}>Wheelchair accessible rides in Victoria →</Link>
             </div>
           </div>
@@ -214,8 +215,9 @@ export default function Home() {
               ))}
             </div>
             <div style={{display:'flex',gap:10,flexWrap:'wrap'}}>
-              <Link href="/tours" className="btn-primary">Explore Tour Stops</Link>
-              <a href="https://wa.me/12509868284?text=Hi Jay, I'm interested in a Victoria city tour!" className="btn-secondary">Book a Tour</a>
+              <a href="mailto:1cab.victoria@gmail.com?subject=Victoria City Tour Booking" className="btn-primary">✉ Email to Book a Tour</a>
+              <Link href="/tours" className="btn-secondary">Explore Tour Stops</Link>
+              <a href="https://wa.me/12509868284?text=Hi Jay, I'm interested in a Victoria city tour!" className="btn-secondary">WhatsApp</a>
             </div>
           </div>
 
@@ -256,9 +258,9 @@ export default function Home() {
         <div className="fleet-g">
           {fleetItems.map(f=>(
             <Link key={f.n} href="/fleet" style={{textDecoration:'none',position:'relative',height:'clamp(110px,14vw,190px)',overflow:'hidden',display:'block'}}>
-              <Image src={f.img} alt={f.n} fill style={{objectFit:'cover',filter:'saturate(0.3) brightness(0.55)',transition:'all 0.4s'}} unoptimized
-                onMouseEnter={e=>{e.currentTarget.style.filter='saturate(0.9) brightness(0.75)';e.currentTarget.style.transform='scale(1.05)'}}
-                onMouseLeave={e=>{e.currentTarget.style.filter='saturate(0.3) brightness(0.55)';e.currentTarget.style.transform='scale(1)'}}
+              <Image src={f.img} alt={f.n} fill style={{objectFit:'cover',transition:'all 0.4s'}} sizes="(max-width:768px) 50vw, 25vw"
+                onMouseEnter={e=>{e.currentTarget.style.transform='scale(1.05)'}}
+                onMouseLeave={e=>{e.currentTarget.style.transform='scale(1)'}}
               />
               <div style={{position:'absolute',inset:0,background:'linear-gradient(0deg,rgba(0,0,0,0.9) 0%,transparent 55%)'}} />
               <div style={{position:'absolute',bottom:0,left:0,right:0,padding:'8px 10px'}}>
@@ -305,7 +307,9 @@ export default function Home() {
             <p style={{fontSize:10,fontWeight:700,letterSpacing:'0.1em',textTransform:'uppercase',color:'rgba(255,255,255,0.25)',marginBottom:12}}>Leave a Review</p>
             <div style={{display:'flex',gap:8,justifyContent:'center',flexWrap:'wrap'}}>
               <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:10,padding:'8px 14px'}}>⭐ Google</a>
-              {/* TripAdvisor / Viator hidden until Book A Cab's own listing URLs are confirmed by the client */}
+              <a href="https://www.tripadvisor.com/UserReviewEdit-g181772-d34500352-Explore_Victoria_BC_with_Private_Bus-Sidney_Victoria_Capital_Regional_District_Vancouver_Is.html" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:10,padding:'8px 14px'}}>Tripadvisor</a>
+              <a href="https://www.viator.com/tours/Vancouver-Island/Personalized-Victoria-City-Tours-and-Accessible-Transportation/d30423-5664162P3" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:10,padding:'8px 14px'}}>Viator</a>
+              <a href="https://g.page/r/CU7QJF11gO34EBI" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:10,padding:'8px 14px'}}>Read Google Reviews</a>
             </div>
           </div>
         </div>
@@ -317,8 +321,8 @@ export default function Home() {
       <h2 className="font-display" style={{fontSize:'clamp(2.2rem,8vw,5rem)',lineHeight:0.9,marginBottom:12}}>READY TO<br /><span style={{color:'var(--gold)'}}>RIDE?</span></h2>
       <p style={{fontSize:'clamp(12px,1.8vw,14px)',color:'rgba(255,255,255,0.3)',lineHeight:1.8,maxWidth:380,margin:'0 auto 28px'}}>Text 2–3 hrs ahead with pickup location, date/time, number of passengers and bags & where you are going.</p>
       <div style={{display:'flex',gap:10,justifyContent:'center',flexWrap:'wrap'}}>
-        <a href="sms:+12509868284" className="btn-primary">💬 Text</a>
-        <a href="mailto:1cab.victoria@gmail.com" className="btn-secondary">✉ Email</a>
+        <a href="mailto:1cab.victoria@gmail.com?subject=Book a Cab" className="btn-primary">✉ Email</a>
+        <a href="sms:+12509868284" className="btn-secondary">💬 Text</a>
         <a href="https://wa.me/12509868284" className="btn-secondary"><WA />WhatsApp</a>
         <a href="tel:+12509868284" className="btn-secondary">📞 Call</a>
         <Link href="/contact#booking-form" className="btn-secondary">Send Enquiry</Link>

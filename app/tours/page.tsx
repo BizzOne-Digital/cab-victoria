@@ -45,7 +45,7 @@ const packages: Pkg[] = [
    highlight:'12 stops · Perfect for cruise visitors'},
   {id:'2hr',label:'2',hours:'2 hours',tag:'Victoria City Highlights',stops:[...tour1,...tour2Extra],
    desc:'Everything in the Express Tour plus Craigdarroch Castle, Government House, Inner Harbour & Bastion Square.',
-   img:'/tours/castle-day.jpeg',
+   img:'/tours/city-highlights-2hr.jpg',
    highlight:'16 stops · Our most popular tour'},
   {id:'3hr',label:'3',hours:'3 hours',tag:'Grand City Tour',stops:[...tour1,...tour2Extra,...tour3Extra],
    desc:'The full city experience — all 2-hour stops plus Mt. Tolmie viewpoint, Gorge Waterway & Japanese Garden.',
@@ -53,7 +53,7 @@ const packages: Pkg[] = [
    highlight:'19 stops · The complete experience'},
   {id:'4hr',label:'4',hours:'4 hours',tag:'Victoria Garden Tour',stops:tour4,
    desc:'Includes the world-famous Butchart Gardens plus a selection of city highlights. A must for garden lovers.',
-   img:'/tours/butchart-day.jpg',
+   img:'/tours/garden-tour-4hr.jpg',
    highlight:'9 stops · Includes Butchart Gardens'},
   {id:'full',label:'FULL',hours:'Full day',tag:'Full Day Tour',stops:allNames,
    desc:'Every stop. Every garden. Every viewpoint. The ultimate Victoria experience with no rush.',
@@ -108,6 +108,26 @@ export default function ToursPage() {
         <p style={{fontSize:10,fontWeight:700,letterSpacing:'0.14em',textTransform:'uppercase',color:'var(--gold)',marginBottom:6}}>Explore Victoria your way</p>
         <h1 className="font-display" style={{fontSize:'clamp(2.2rem,7vw,5.5rem)',lineHeight:0.9}}>PRIVATE VICTORIA{' '}<br /><span style={{color:'var(--gold)'}}>CITY TOURS</span></h1>
         <p style={{color:'rgba(255,255,255,0.4)',fontSize:'clamp(12px,1.8vw,14px)',maxWidth:480,lineHeight:1.7,marginTop:8}}>Pick a tour below to see all the stops. Every tour is fully customizable.</p>
+      </div>
+    </section>
+
+    {/* ── WHAT MAKES OUR TOURS DIFFERENT ── */}
+    <section style={{background:'#080808',padding:'clamp(36px,5vw,56px) 0',borderBottom:'1px solid #141414'}}>
+      <div className="wrap" style={{maxWidth:960}}>
+        <h2 className="font-display" style={{fontSize:'clamp(1.6rem,4vw,2.8rem)',lineHeight:1,marginBottom:18,textAlign:'center'}}>MORE THAN SIGHTSEEING</h2>
+        <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(220px,1fr))',gap:12}}>
+          {[
+            ['Guided storytelling','Guided story-telling and local insights about Victoria’s history, people and hidden gems.'],
+            ['Curated itineraries','Specially curated, highly customizable itineraries rather than point-to-point sightseeing.'],
+            ['Mic & commentary tours','Your driver is equipped with a microphone or PA system, so everyone on board enjoys a seamless experience.'],
+            ['Private & black car service','Private tours, private guide, black chauffeur service and black car service.'],
+          ].map(([t,d])=>(
+            <div key={t} style={{border:'1px solid rgba(245,166,35,0.18)',background:'rgba(245,166,35,0.04)',padding:'16px 18px',borderRadius:2}}>
+              <h3 style={{fontSize:14,fontWeight:700,color:'var(--gold)',marginBottom:6}}>{t}</h3>
+              <p style={{fontSize:13,color:'rgba(255,255,255,0.6)',lineHeight:1.7}}>{d}</p>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
 
@@ -221,14 +241,14 @@ export default function ToursPage() {
           {/* Book button */}
           <div style={{marginTop:24,padding:'18px 20px',background:'rgba(245,166,35,0.04)',border:'1px solid rgba(245,166,35,0.15)',borderRadius:4,textAlign:'center'}}>
             <div style={{display:'flex',gap:10,justifyContent:'center',flexWrap:'wrap'}}>
-              <a href={`https://wa.me/12509868284?text=Hi Jay, I'd like to book the ${activePkg.tag}. Please share pricing.`} className="btn-primary" style={{fontSize:13,padding:'12px 28px'}}>
-                Book for {activePkg.hours}
+              <a href={`mailto:1cab.victoria@gmail.com?subject=${activePkg.tag} Enquiry&body=Hi Jay, I'd like to book the ${activePkg.tag}. Please share pricing.`} className="btn-primary" style={{fontSize:13,padding:'12px 28px'}}>
+                ✉ Email to Book ({activePkg.hours})
               </a>
               <a href={`sms:+12509868284?body=Hi Jay, I'd like to book the ${activePkg.tag}.`} className="btn-secondary" style={{fontSize:12,padding:'10px 20px'}}>
                 💬 Text
               </a>
-              <a href={`mailto:1cab.victoria@gmail.com?subject=${activePkg.tag} Enquiry&body=Hi Jay, I'd like to book the ${activePkg.tag}. Please share pricing.`} className="btn-secondary" style={{fontSize:12,padding:'10px 20px'}}>
-                ✉ Email
+              <a href={`https://wa.me/12509868284?text=Hi Jay, I'd like to book the ${activePkg.tag}. Please share pricing.`} className="btn-secondary" style={{fontSize:12,padding:'10px 20px'}}>
+                WhatsApp
               </a>
             </div>
           </div>
@@ -262,9 +282,9 @@ export default function ToursPage() {
       <h2 className="font-display" style={{fontSize:'clamp(1.8rem,5vw,3.5rem)',marginBottom:10}}>READY TO EXPLORE?</h2>
       <p style={{color:'rgba(255,255,255,0.3)',marginBottom:24,fontSize:'clamp(12px,1.8vw,13px)',maxWidth:440,margin:'0 auto 24px'}}>1 to 20 passengers. Contact Jay for pricing and custom routes.</p>
       <div style={{display:'flex',gap:10,justifyContent:'center',flexWrap:'wrap'}}>
-        <a href="https://wa.me/12509868284?text=Hi Jay, I'd like to book a Victoria city tour!" className="btn-primary">Book via WhatsApp</a>
+        <a href="mailto:1cab.victoria@gmail.com?subject=Victoria City Tour Booking" className="btn-primary">✉ Email to Book a Tour</a>
         <a href="sms:+12509868284" className="btn-secondary">💬 Text</a>
-        <a href="mailto:1cab.victoria@gmail.com" className="btn-secondary">✉ Email</a>
+        <a href="https://wa.me/12509868284?text=Hi Jay, I'd like to book a Victoria city tour!" className="btn-secondary">WhatsApp</a>
         <a href="tel:+12509868284" className="btn-secondary">📞 Call</a>
       </div>
     </section>

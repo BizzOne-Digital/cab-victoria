@@ -9,6 +9,7 @@ const fleet = [
   {name:'Electric Cars',cap:'1–3 passengers',img:'/vehicles/electric-car.jpg',note:'Zero emissions, silent, ultra-modern. Perfect for eco-conscious travellers.',tags:['Zero emissions','Silent','Modern'],ideal:'Solo/couple · Airport · City'},
   {name:'Red Passenger Van',cap:'Up to 6',img:'/vehicles/red-van-6pax.jpg',note:'Spacious and comfortable for families. Ample luggage space for 8 bags.',tags:['Family','Luggage','Groups'],ideal:'Families · Small groups · Airport'},
   {name:'High Roof Transit Van',cap:'Up to 14',img:'/vehicles/14pes.jpg',note:'Maximum headroom and luggage capacity. Best for airport groups with lots of bags.',tags:['High headroom','14 seats','Luggage'],ideal:'Airport groups · Equipment'},
+  {name:'Luxury SUV – Cadillac Escalade',cap:'Luxury SUV',img:'/vehicles/escalade-suv.jpg',note:'Premium full-size luxury SUV for executive travel, VIP airport transfers and special occasions.',tags:['Luxury','VIP','Executive'],ideal:'VIP · Airport · Corporate'},
   {name:'Town Car',cap:'1–4 passengers',img:'/vehicles/Towncar.jpg',note:'Executive sedan with premium interior. The choice for business and VIP travel.',tags:['Executive','VIP','Business'],ideal:'Business travel · VIP transfers'},
 ]
 
@@ -17,7 +18,7 @@ export default function FleetPage() {
     <>
     <style>{`
       .fleet-pop  { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
-      .fleet-rest { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-top:12px; }
+      .fleet-rest { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:12px; margin-top:12px; }
       .cmp-row    { display:grid; grid-template-columns:1fr 110px 1fr; padding:13px 18px; border-bottom:1px solid #141414; align-items:center; transition:background 0.2s; }
       .cmp-row:last-child { border-bottom:none; }
       .cmp-row:hover { background:#0f0f0f; }
@@ -60,7 +61,7 @@ export default function FleetPage() {
               onMouseLeave={e=>(e.currentTarget.style.borderColor='#1a1a1a')}
             >
               <div style={{position:'relative',height:'clamp(180px,20vw,250px)'}}>
-                <Image src={f.img} alt={f.name} fill style={{objectFit:'cover',transition:'transform 0.5s'}} unoptimized
+                <Image src={f.img} alt={f.name} fill style={{objectFit:'cover',transition:'transform 0.5s'}} sizes="(max-width:640px) 100vw, 33vw"
                   onMouseEnter={e=>e.currentTarget.style.transform='scale(1.03)'}
                   onMouseLeave={e=>e.currentTarget.style.transform='scale(1)'}
                 />
@@ -87,7 +88,7 @@ export default function FleetPage() {
               onMouseLeave={e=>(e.currentTarget.style.borderColor='#1a1a1a')}
             >
               <div style={{position:'relative',height:'clamp(180px,20vw,250px)'}}>
-                <Image src={f.img} alt={f.name} fill style={{objectFit:'cover',transition:'transform 0.4s'}} unoptimized
+                <Image src={f.img} alt={f.name} fill style={{objectFit:'cover',transition:'transform 0.4s'}} sizes="(max-width:640px) 100vw, 33vw"
                   onMouseEnter={e=>e.currentTarget.style.transform='scale(1.03)'}
                   onMouseLeave={e=>e.currentTarget.style.transform='scale(1)'}
                 />
@@ -130,9 +131,9 @@ export default function FleetPage() {
       <h2 className="font-display" style={{fontSize:'clamp(1.8rem,5vw,3.5rem)',marginBottom:10}}>NOT SURE WHICH?</h2>
       <p style={{color:'rgba(255,255,255,0.3)',marginBottom:24,fontSize:'clamp(12px,1.8vw,13px)'}}>Tell Jay your group size and destination — he’ll recommend the right vehicle instantly.</p>
       <div style={{display:'flex',gap:10,justifyContent:'center',flexWrap:'wrap'}}>
-        <a href="https://wa.me/12509868284?text=Hi Jay, I need help choosing the right vehicle." className="btn-primary">Ask Jay on WhatsApp</a>
+        <a href="mailto:1cab.victoria@gmail.com?subject=Help choosing a vehicle" className="btn-primary">✉ Email Jay</a>
         <a href="sms:+12509868284" className="btn-secondary">💬 Text</a>
-        <a href="mailto:1cab.victoria@gmail.com" className="btn-secondary">✉ Email</a>
+        <a href="https://wa.me/12509868284?text=Hi Jay, I need help choosing the right vehicle." className="btn-secondary">WhatsApp</a>
         <a href="tel:+12509868284" className="btn-secondary">📞 Call</a>
       </div>
     </section>

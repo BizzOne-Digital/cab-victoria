@@ -8,7 +8,7 @@ const Tick = () => <svg width="13" height="13" viewBox="0 0 24 24" fill="none" s
 const svcs = [
   {id:'airport-transfer',title:'Airport & Ferry Transfer',tagline:'Send your flight details for Victoria Airport (YYJ).',img:'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=900&q=80',points:['Victoria International Airport (YYJ)','BC Ferries — Swartz Bay & Tsawwassen','Real-time flight tracking','Meet & greet with name board','All hours — early morning to late night'],note:'Text 2–3 hrs ahead with location, date, time, number of passengers and bags.',href:null,more:'/airport-ferry-transfers'},
   {id:'city-tours',title:'Victoria City Tours',tagline:'Specialist in personalized Victoria tours — day or night.',img:'/tours/inner-harbour-day.webp',points:['1 hour Express tour','Victoria City Highlights 2 hours','Grand City Tour 3 hours','Victoria Garden Tour 4 hours','Full day Tour','1 to 20 passengers'],note:'See the Tours page to preview every stop with day & night images.',href:'/tours'},
-  {id:'outstation-trips',title:'Outstation Trips',tagline:'Victoria is just the beginning.',img:'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=900&q=80',points:['Vancouver','Whistler','Nanaimo','Tofino','Port Hardy','Flexible departure times · Multiple vehicle sizes'],note:'Contact Jay for custom route pricing.',href:null},
+  {id:'outstation-trips',title:'Outstation Trips',tagline:'Victoria is just the beginning.',img:'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=900&q=80',points:['Vancouver','Whistler','Nanaimo','Tofino','Port Hardy','Port Alberni','Hope','Bamfield','Duncan','Langley','Flexible departure times · Multiple vehicle sizes'],note:'Contact Jay for custom route pricing.',href:null},
   {id:'cowichan-valley',title:'Cowichan Valley Wine / Cider / Distillery & Craft Spirits Tour',tagline:'4–6 hours. Discover the best of Cowichan Valley.',img:'https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=900&q=80',points:['Wine, cider, distillery and craft spirits tastings','Scenic drive through Cowichan Valley','Visit award-winning estates and hidden gems','Flexible 4–6 hour itinerary','1 to 20 passengers'],note:'Let Jay plan the perfect tasting route for your group.',href:null,more:'/tours/cowichan-valley-wine-tour'},
   {id:'malahat-skywalk',title:'Malahat Skywalk & Castle Tour',tagline:'4–5 hours. Walk above the treetops and visit a castle.',img:'/services/malahat-tour.jpg',points:['Breathtaking spiral tower with panoramic views','Walk through ancient Douglas Fir canopy','Castle visit included in the tour','Scenic drive along the Malahat','Can be combined with wine tour or city tour'],note:'Popular experience — book ahead for the best times.',href:null,more:'/tours/malahat-skywalk'},
   {id:'designated-driver',title:'Designated Driver',tagline:'Your car, our driver. Enjoy responsibly.',img:'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=900&q=80',points:['Jay drives your own vehicle home','Ideal for dinners, weddings, nights out','Licensed and insured driver','Available across Greater Victoria','Book ahead or call on the night'],note:'Popular on weekends — book early.',href:null},
@@ -79,11 +79,11 @@ export default function ServicesPage() {
                 💡 {s.note}
               </div>
               <div style={{display:'flex',gap:8,flexWrap:'wrap'}}>
-                {s.href && <Link href={s.href} className="btn-primary" style={{fontSize:11,padding:'8px 16px'}}>Preview stops</Link>}
-                {'more' in s && s.more && <Link href={s.more} className="btn-primary" style={{fontSize:11,padding:'8px 16px'}}>Learn more: {s.title}</Link>}
-                <a href={`https://wa.me/12509868284?text=Hi Jay, I'm interested in ${s.title}.`} className="btn-secondary" style={{fontSize:11,padding:'8px 16px'}}>Enquire via WhatsApp</a>
+                {s.href && <Link href={s.href} className="btn-secondary" style={{fontSize:11,padding:'8px 16px'}}>Preview stops</Link>}
+                {'more' in s && s.more && <Link href={s.more} className="btn-secondary" style={{fontSize:11,padding:'8px 16px'}}>Learn more: {s.title}</Link>}
+                <a href={`mailto:1cab.victoria@gmail.com?subject=${s.title} Enquiry`} className="btn-primary" style={{fontSize:11,padding:'8px 16px'}}>✉ Email to Book</a>
                 <a href={`sms:+12509868284?body=Hi Jay, I'm interested in ${s.title}.`} className="btn-secondary" style={{fontSize:11,padding:'8px 16px'}}>Text</a>
-                <a href={`mailto:1cab.victoria@gmail.com?subject=${s.title} Enquiry`} className="btn-secondary" style={{fontSize:11,padding:'8px 16px'}}>Email</a>
+                <a href={`https://wa.me/12509868284?text=Hi Jay, I'm interested in ${s.title}.`} className="btn-secondary" style={{fontSize:11,padding:'8px 16px'}}>WhatsApp</a>
               </div>
             </div>
           </div>
@@ -96,8 +96,8 @@ export default function ServicesPage() {
       <h2 className="font-display" style={{fontSize:'clamp(1.8rem,5vw,3.5rem)',marginBottom:10}}>READY TO BOOK?</h2>
       <p style={{color:'rgba(255,255,255,0.3)',marginBottom:24,fontSize:'clamp(12px,1.8vw,13px)'}}>Contact Jay directly. Quick response, personal service, no hidden fees.</p>
       <div style={{display:'flex',gap:10,justifyContent:'center',flexWrap:'wrap'}}>
-        <a href="sms:+12509868284" className="btn-primary">💬 Text Jay</a>
-        <a href="mailto:1cab.victoria@gmail.com" className="btn-secondary">✉ Email</a>
+        <a href="mailto:1cab.victoria@gmail.com" className="btn-primary">✉ Email Jay</a>
+        <a href="sms:+12509868284" className="btn-secondary">💬 Text Jay</a>
         <a href="https://wa.me/12509868284" className="btn-secondary">WhatsApp</a>
         <a href="tel:+12509868284" className="btn-secondary">📞 Call</a>
       </div>

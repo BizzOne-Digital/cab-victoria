@@ -4,7 +4,7 @@ import { pageMeta, breadcrumbLd } from '@/lib/seo'
 export const metadata = pageMeta(
   '/fleet',
   'Our Fleet: Wheelchair Van, Limo & 20-Seat Bus | Book A Cab',
-  'Compare Book A Cab’s 7 vehicles in Victoria, BC: sedan, SUV, wheelchair accessible van, stretch limo and group bus for up to 20 passengers.',
+  'Compare Book A Cab’s 8 vehicles in Victoria, BC: town car, Cadillac Escalade SUV, wheelchair van, stretch limo and group bus for up to 20 passengers.',
 )
 
 export default function Layout({ children }: { children: React.ReactNode }) {

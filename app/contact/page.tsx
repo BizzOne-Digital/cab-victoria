@@ -46,8 +46,8 @@ export default function ContactPage() {
   }
 
   const methods = [
+    {icon:'📧',label:'Email',val:'1cab.victoria@gmail.com',note:'Preferred',href:'mailto:1cab.victoria@gmail.com',ext:false},
     {icon:'💬',label:'Text',val:'+1 (250) 986-8284',note:'Quick & easy',href:'sms:+12509868284',ext:false},
-    {icon:'📧',label:'Email',val:'1cab.victoria@gmail.com',note:'For longer enquiries',href:'mailto:1cab.victoria@gmail.com',ext:false},
     {icon:'💬',label:'WhatsApp',val:'+1 (250) 986-8284',note:'Also fast',href:'https://wa.me/12509868284',ext:true},
     {icon:'📞',label:'Call',val:'+1 (250) 986-8284',note:'Text or email preferred',href:'tel:+12509868284',ext:false},
   ]
@@ -103,7 +103,8 @@ export default function ContactPage() {
               <p style={{fontSize:'clamp(11px,1.5vw,12px)',color:'rgba(255,255,255,0.3)',lineHeight:1.7,marginBottom:14}}>Had a great experience? Help other travellers find Book A Cab Victoria.</p>
               <div style={{display:'flex',gap:8,flexWrap:'wrap'}}>
                 <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:11,padding:'9px 18px'}}>⭐ Google ↗</a>
-                {/* TripAdvisor / Viator hidden until Book A Cab's own listing URLs are confirmed by the client */}
+                              <a href="https://www.tripadvisor.com/UserReviewEdit-g181772-d34500352-Explore_Victoria_BC_with_Private_Bus-Sidney_Victoria_Capital_Regional_District_Vancouver_Is.html" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:11,padding:'9px 18px'}}>Tripadvisor ↗</a>
+                <a href="https://www.viator.com/tours/Vancouver-Island/Personalized-Victoria-City-Tours-and-Accessible-Transportation/d30423-5664162P3" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:11,padding:'9px 18px'}}>Viator ↗</a>
               </div>
             </div>
           </div>
@@ -216,11 +217,11 @@ export default function ContactPage() {
       <div className="wrap" style={{maxWidth:880}}>
         <h2 className="font-display" style={{fontSize:'clamp(1.5rem,3.5vw,2.4rem)',marginBottom:10}}>Ways to Book</h2>
         <p style={{fontSize:14,color:'rgba(255,255,255,0.5)',lineHeight:1.8,marginBottom:32}}>
-          Text, WhatsApp or call Jay at <a href="tel:+12509868284" style={{color:'var(--gold)'}}>+1 (250) 986-8284</a>, email <a href="mailto:1cab.victoria@gmail.com" style={{color:'var(--gold)'}}>1cab.victoria@gmail.com</a>, or use the form above. Text 2 to 3 hours ahead with your pickup location, date, time, number of passengers and bags, and where you are going.
+          Email Jay at <a href="mailto:1cab.victoria@gmail.com" style={{color:'var(--gold)'}}>1cab.victoria@gmail.com</a>, or text, WhatsApp or call at <a href="tel:+12509868284" style={{color:'var(--gold)'}}>+1 (250) 986-8284</a>, or use the form above. Text 2 to 3 hours ahead with your pickup location, date, time, number of passengers and bags, and where you are going.
         </p>
         <h2 className="font-display" style={{fontSize:'clamp(1.5rem,3.5vw,2.4rem)',marginBottom:10}}>Service Area</h2>
         <p style={{fontSize:14,color:'rgba(255,255,255,0.5)',lineHeight:1.8,marginBottom:32}}>
-          Book A Cab serves Victoria and Greater Victoria, BC, including <a href="/airport-ferry-transfers" style={{color:'var(--gold)'}}>Victoria International Airport (YYJ) and the BC Ferries terminals</a>. Longer trips to Vancouver, Whistler, Nanaimo, Tofino and Port Hardy are available on request.
+          Book A Cab serves Victoria and Greater Victoria, BC, including <a href="/airport-ferry-transfers" style={{color:'var(--gold)'}}>Victoria International Airport (YYJ) and the BC Ferries terminals</a>. Longer trips to Vancouver, Whistler, Nanaimo, Tofino, Port Hardy, Port Alberni, Hope, Bamfield, Duncan and Langley are available on request.
         </p>
         <h2 className="font-display" style={{fontSize:'clamp(1.5rem,3.5vw,2.4rem)',marginBottom:10}}>FAQs</h2>
         {[

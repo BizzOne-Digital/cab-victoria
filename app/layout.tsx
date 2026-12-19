@@ -3,6 +3,7 @@ import './globals.css'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import Analytics from '@/components/Analytics'
+import ReachOutPopup from '@/components/ReachOutPopup'
 import { Bebas_Neue, Outfit } from 'next/font/google'
 
 const bebas = Bebas_Neue({ weight: '400', subsets: ['latin'], display: 'swap', variable: '--font-bebas' })
@@ -43,7 +44,8 @@ const jsonLd = {
       telephone: '+1-250-986-8284',
       founder: { '@type': 'Person', name: 'Jaydeep Mohan' },
       areaServed: { '@type': 'City', name: 'Victoria, BC' },
-      // TODO [CONFIRM]: switch email to a domain address if agreed; add sameAs (Google Business Profile, TripAdvisor, Viator, socials)
+      sameAs: ['https://g.page/r/CU7QJF11gO34EBI', 'https://www.viator.com/tours/Vancouver-Island/Personalized-Victoria-City-Tours-and-Accessible-Transportation/d30423-5664162P3'],
+      // TODO [CONFIRM]: switch email to a domain address if agreed (Google Business Profile, TripAdvisor, Viator, socials)
     },
     {
       '@type': 'WebSite',
@@ -67,6 +69,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </main>
         <Footer />
         <Analytics />
+        <ReachOutPopup />
       </body>
     </html>
   )
