@@ -221,25 +221,25 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="tour-imgs">
+          <Link href="/tours?tour=full" className="tour-imgs" aria-label="View stops of the Full Day Tour" style={{display:'block',textDecoration:'none'}}>
             <div style={{position:'relative',height:'clamp(150px,20vw,230px)',overflow:'hidden',marginBottom:3}}>
-              <Image src="/tours/inner-harbour-day.webp" alt="Inner Harbour" fill style={{objectFit:'cover'}} unoptimized />
+              <Image src="/tours/inner-harbour-day.webp" alt="Inner Harbour, Victoria BC" fill sizes="(max-width:768px) 100vw, 50vw" style={{objectFit:'cover'}} />
               <div style={{position:'absolute',inset:0,background:'linear-gradient(0deg,rgba(0,0,0,0.6) 0%,transparent 50%)'}} />
               <div style={{position:'absolute',bottom:12,left:14}}>
                 <div style={{fontSize:13,fontWeight:700,color:'#fff'}}>Inner Harbour</div>
-                <div style={{fontSize:10,color:'var(--gold)',fontWeight:700,letterSpacing:'0.06em',textTransform:'uppercase'}}>Day & Night</div>
+                <div style={{fontSize:10,color:'var(--gold)',fontWeight:700,letterSpacing:'0.06em',textTransform:'uppercase'}}>View stops: Full Day Tour →</div>
               </div>
             </div>
             <div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:3}}>
-              {[['Butchart Gardens','/tours/butchart-day.jpg'],['Dallas Road','/tours/dallas-road-day.jpeg']].map(([n,img])=>(
+              {[['Butchart Gardens','/tours/garden-tour-4hr.jpg'],['Dallas Road','/tours/dallas-road-day.jpeg']].map(([n,img])=>(
                 <div key={n} style={{position:'relative',height:'clamp(90px,10vw,140px)',overflow:'hidden'}}>
-                  <Image src={img} alt={n} fill style={{objectFit:'cover'}} unoptimized />
-                  <div style={{position:'absolute',inset:0,background:'rgba(0,0,0,0.45)'}} />
-                  <div style={{position:'absolute',bottom:8,left:10,fontSize:10,fontWeight:600,color:'rgba(255,255,255,0.7)'}}>{n}</div>
+                  <Image src={img} alt={`${n}, Victoria BC`} fill sizes="25vw" style={{objectFit:'cover'}} />
+                  <div style={{position:'absolute',inset:0,background:'linear-gradient(0deg,rgba(0,0,0,0.55) 0%,transparent 60%)'}} />
+                  <div style={{position:'absolute',bottom:8,left:10,fontSize:10,fontWeight:600,color:'#fff'}}>{n}</div>
                 </div>
               ))}
             </div>
-          </div>
+          </Link>
         </div>
       </div>
     </section>

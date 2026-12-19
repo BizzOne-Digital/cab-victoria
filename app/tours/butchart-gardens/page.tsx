@@ -17,7 +17,7 @@ export default function Page() {
       serviceType="Garden lovers, families and visitors to Victoria"
       eyebrow="Victoria Garden Tour · About 4 hours"
       h1="Private Butchart Gardens Tour"
-      heroImg="/tours/butchart-day.jpg"
+      heroImg="/tours/garden-tour-4hr.jpg"
       heroAlt="Butchart Gardens near Victoria BC on a private tour"
       message="Hi Jay, I'm interested in the Butchart Gardens tour."
       intro={[

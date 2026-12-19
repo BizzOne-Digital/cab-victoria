@@ -69,7 +69,7 @@ export default function ServicePage(p: ServicePageProps) {
       <JsonLd data={ld} />
 
       {/* Hero */}
-      <section style={{ minHeight: 'clamp(360px,55vw,560px)', position: 'relative', display: 'flex', alignItems: 'flex-end', padding: '120px 0 40px', overflow: 'hidden' }}>
+      <section style={{ minHeight: 'clamp(360px,55vw,560px)', position: 'relative', display: 'flex', alignItems: 'flex-end', padding: '140px 0 40px', overflow: 'hidden' }}>
         <div style={{ position: 'absolute', inset: 0 }}>
           <Image src={p.heroImg} alt={p.heroAlt} fill sizes="100vw" style={{ objectFit: 'cover' }} priority />
           <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(0deg,rgba(0,0,0,0.95) 0%,rgba(0,0,0,0.55) 60%,rgba(0,0,0,0.3) 100%)' }} />

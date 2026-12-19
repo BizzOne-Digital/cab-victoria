@@ -6,7 +6,7 @@ import Link from 'next/link'
 const Tick = () => <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" strokeWidth="2.5" style={{flexShrink:0,marginTop:4}}><polyline points="20 6 9 17 4 12"/></svg>
 
 const svcs = [
-  {id:'airport-transfer',title:'Airport & Ferry Transfer',tagline:'Send your flight details for Victoria Airport (YYJ).',img:'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=900&q=80',points:['Victoria International Airport (YYJ)','BC Ferries — Swartz Bay & Tsawwassen','Real-time flight tracking','Meet & greet with name board','All hours — early morning to late night'],note:'Text 2–3 hrs ahead with location, date, time, number of passengers and bags.',href:null,more:'/airport-ferry-transfers'},
+  {id:'airport-transfer',title:'Airport & Ferry Transfer',tagline:'Send your flight details for Victoria Airport (YYJ).',img:'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=900&q=80',points:['Victoria International Airport (YYJ)','BC Ferries terminal (Swartz Bay) & Tsawwassen','Real-time flight tracking','Meet & greet with name board','All hours — early morning to late night'],note:'Text 2–3 hrs ahead with location, date, time, number of passengers and bags.',href:null,more:'/airport-ferry-transfers'},
   {id:'city-tours',title:'Victoria City Tours',tagline:'Specialist in personalized Victoria tours — day or night.',img:'/tours/inner-harbour-day.webp',points:['1 hour Express tour','Victoria City Highlights 2 hours','Grand City Tour 3 hours','Victoria Garden Tour 4 hours','Full day Tour','1 to 20 passengers'],note:'See the Tours page to preview every stop with day & night images.',href:'/tours'},
   {id:'outstation-trips',title:'Outstation Trips',tagline:'Victoria is just the beginning.',img:'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=900&q=80',points:['Vancouver','Whistler','Nanaimo','Tofino','Port Hardy','Port Alberni','Hope','Bamfield','Duncan','Langley','Flexible departure times · Multiple vehicle sizes'],note:'Contact Jay for custom route pricing.',href:null},
   {id:'cowichan-valley',title:'Cowichan Valley Wine / Cider / Distillery & Craft Spirits Tour',tagline:'4–6 hours. Discover the best of Cowichan Valley.',img:'https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=900&q=80',points:['Wine, cider, distillery and craft spirits tastings','Scenic drive through Cowichan Valley','Visit award-winning estates and hidden gems','Flexible 4–6 hour itinerary','1 to 20 passengers'],note:'Let Jay plan the perfect tasting route for your group.',href:null,more:'/tours/cowichan-valley-wine-tour'},
@@ -39,7 +39,7 @@ export default function ServicesPage() {
     `}</style>
 
     {/* Hero */}
-    <section style={{height:'clamp(240px,40vw,440px)',position:'relative',display:'flex',alignItems:'flex-end',paddingBottom:40,overflow:'hidden'}}>
+    <section style={{minHeight:'clamp(240px,40vw,440px)',position:'relative',display:'flex',alignItems:'flex-end',paddingBottom:40,overflow:'hidden'}}>
       <div style={{position:'absolute',inset:0}}>
         <Image src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=1600&q=85" alt="Private transportation services in Victoria BC" fill style={{objectFit:'cover'}} sizes="100vw" priority />
         <div style={{position:'absolute',inset:0,background:'linear-gradient(0deg,rgba(0,0,0,0.94) 0%,rgba(0,0,0,0.32) 60%,rgba(0,0,0,0.12) 100%)'}} />

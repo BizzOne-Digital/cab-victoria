@@ -9,7 +9,7 @@ const fleet = [
   {name:'Electric Cars',cap:'1–3 passengers',img:'/vehicles/electric-car.jpg',note:'Zero emissions, silent, ultra-modern. Perfect for eco-conscious travellers.',tags:['Zero emissions','Silent','Modern'],ideal:'Solo/couple · Airport · City'},
   {name:'Red Passenger Van',cap:'Up to 6',img:'/vehicles/red-van-6pax.jpg',note:'Spacious and comfortable for families. Ample luggage space for 8 bags.',tags:['Family','Luggage','Groups'],ideal:'Families · Small groups · Airport'},
   {name:'High Roof Transit Van',cap:'Up to 14',img:'/vehicles/14pes.jpg',note:'Maximum headroom and luggage capacity. Best for airport groups with lots of bags.',tags:['High headroom','14 seats','Luggage'],ideal:'Airport groups · Equipment'},
-  {name:'Luxury SUV – Cadillac Escalade',cap:'Luxury SUV',img:'/vehicles/escalade-suv.jpg',note:'Premium full-size luxury SUV for executive travel, VIP airport transfers and special occasions.',tags:['Luxury','VIP','Executive'],ideal:'VIP · Airport · Corporate'},
+  {name:'Luxury SUV – Cadillac Escalade',cap:'Up to 6',img:'/vehicles/escalade-suv.jpg',note:'Premium full-size luxury SUV for executive travel, VIP airport transfers and special occasions.',tags:['Luxury','VIP','Executive'],ideal:'VIP · Airport · Corporate'},
   {name:'Town Car',cap:'1–4 passengers',img:'/vehicles/Towncar.jpg',note:'Executive sedan with premium interior. The choice for business and VIP travel.',tags:['Executive','VIP','Business'],ideal:'Business travel · VIP transfers'},
 ]
 
@@ -37,7 +37,7 @@ export default function FleetPage() {
     `}</style>
 
     {/* Hero */}
-    <section style={{height:'clamp(240px,40vw,460px)',position:'relative',display:'flex',alignItems:'flex-end',paddingBottom:40,overflow:'hidden'}}>
+    <section style={{minHeight:'clamp(240px,40vw,460px)',position:'relative',display:'flex',alignItems:'flex-end',paddingBottom:40,overflow:'hidden'}}>
       <div style={{position:'absolute',inset:0}}>
         <Image src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=1600&q=85" alt="Book A Cab vehicle fleet in Victoria BC" fill style={{objectFit:'cover',objectPosition:'center 60%'}} sizes="100vw" priority />
         <div style={{position:'absolute',inset:0,background:'linear-gradient(0deg,rgba(0,0,0,0.94) 0%,rgba(0,0,0,0.35) 55%,rgba(0,0,0,0.1) 100%)'}} />

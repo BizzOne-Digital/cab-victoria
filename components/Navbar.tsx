@@ -84,7 +84,8 @@ export default function Navbar() {
           <div style={{maxWidth:1200,margin:'0 auto',padding:'0 24px',display:'flex',gap:6,justifyContent:'flex-end',width:'100%',flexWrap:'wrap'}}>
             {[
               {href:'mailto:1cab.victoria@gmail.com',label:'✉ Email',bg:'var(--gold)',color:'#000'},
-              {href:'https://g.page/r/CU7QJF11gO34EBI/review',label:'⭐ Review',bg:'#4285F4',color:'#fff',ext:true},
+              {href:'https://g.page/r/CU7QJF11gO34EBI/review',label:'⭐ Google Review',bg:'#4285F4',color:'#fff',ext:true},
+              {href:'https://www.tripadvisor.com/UserReviewEdit-g181772-d34500352-Explore_Victoria_BC_with_Private_Bus-Sidney_Victoria_Capital_Regional_District_Vancouver_Is.html',label:'Review on TripAdvisor',bg:'#4285F4',color:'#fff',ext:true},
               {href:'sms:+12509868284',label:'Text',bg:'#1a1a1a',color:'#ccc',border:'1px solid #2a2a2a'},
               {href:'https://wa.me/12509868284',label:'WhatsApp',bg:'#25D366',color:'#fff',ext:true},
               {href:'tel:+12509868284',label:'📞 Call',bg:'#1a1a1a',color:'#ccc',border:'1px solid #2a2a2a'},
@@ -171,7 +172,8 @@ export default function Navbar() {
                 {href:'https://wa.me/12509868284',label:'WhatsApp',bg:'#25D366',color:'#fff'},
                 {href:'sms:+12509868284',label:'Text',bg:'#1a1a1a',color:'#ccc',border:'1px solid #2a2a2a'},
                 {href:'tel:+12509868284',label:'📞 Call',bg:'#1a1a1a',color:'#ccc',border:'1px solid #2a2a2a'},
-                {href:'https://g.page/r/CU7QJF11gO34EBI/review',label:'⭐ Review',bg:'#4285F4',color:'#fff',ext:true},
+                {href:'https://g.page/r/CU7QJF11gO34EBI/review',label:'⭐ Google Review',bg:'#4285F4',color:'#fff',ext:true},
+              {href:'https://www.tripadvisor.com/UserReviewEdit-g181772-d34500352-Explore_Victoria_BC_with_Private_Bus-Sidney_Victoria_Capital_Regional_District_Vancouver_Is.html',label:'Review on TripAdvisor',bg:'#4285F4',color:'#fff',ext:true},
               ].map(b => (
                 <a key={b.label} href={b.href}
                   target={b.ext ? '_blank' : undefined}

@@ -62,7 +62,7 @@ export default function ContactPage() {
     `}</style>
 
     {/* Hero */}
-    <section style={{paddingTop:'clamp(90px,14vw,140px)',paddingBottom:'clamp(32px,5vw,48px)',background:'linear-gradient(180deg,#0f0f0f 0%,#0a0a0a 100%)',borderBottom:'1px solid #1a1a1a',position:'relative',overflow:'hidden'}}>
+    <section style={{paddingTop:'clamp(110px,14vw,150px)',paddingBottom:'clamp(32px,5vw,48px)',background:'linear-gradient(180deg,#0f0f0f 0%,#0a0a0a 100%)',borderBottom:'1px solid #1a1a1a',position:'relative',overflow:'hidden'}}>
       <div style={{position:'absolute',top:0,right:0,width:'50%',height:'100%',background:'radial-gradient(circle at top right,rgba(245,166,35,0.04) 0%,transparent 60%)',pointerEvents:'none'}} />
       <div className="wrap">
         <Breadcrumbs crumbs={[{ name: 'Contact', path: '/contact' }]} />
@@ -221,7 +221,7 @@ export default function ContactPage() {
         </p>
         <h2 className="font-display" style={{fontSize:'clamp(1.5rem,3.5vw,2.4rem)',marginBottom:10}}>Service Area</h2>
         <p style={{fontSize:14,color:'rgba(255,255,255,0.5)',lineHeight:1.8,marginBottom:32}}>
-          Book A Cab serves Victoria and Greater Victoria, BC, including <a href="/airport-ferry-transfers" style={{color:'var(--gold)'}}>Victoria International Airport (YYJ) and the BC Ferries terminals</a>. Longer trips to Vancouver, Whistler, Nanaimo, Tofino, Port Hardy, Port Alberni, Hope, Bamfield, Duncan and Langley are available on request.
+          Book A Cab serves Victoria and Greater Victoria, BC, including <a href="/airport-ferry-transfers" style={{color:'var(--gold)'}}>Victoria International Airport (YYJ) and the BC Ferries terminal (Swartz Bay)</a>. Longer trips to Vancouver, Whistler, Nanaimo, Tofino, Port Hardy, Port Alberni, Hope, Bamfield, Duncan and Langley are available on request.
         </p>
         <h2 className="font-display" style={{fontSize:'clamp(1.5rem,3.5vw,2.4rem)',marginBottom:10}}>FAQs</h2>
         {[

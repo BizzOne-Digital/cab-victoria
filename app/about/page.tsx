@@ -36,7 +36,7 @@ export default function AboutPage() {
     `}</style>
 
     {/* Hero */}
-    <section style={{height:'clamp(240px,40vw,460px)',position:'relative',display:'flex',alignItems:'flex-end',paddingBottom:40,overflow:'hidden'}}>
+    <section style={{minHeight:'clamp(240px,40vw,460px)',position:'relative',display:'flex',alignItems:'flex-end',paddingBottom:40,overflow:'hidden'}}>
       <div style={{position:'absolute',inset:0}}>
         <Image src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=1600&q=85" alt="Jay" fill style={{objectFit:'cover',objectPosition:'center 40%'}} sizes="100vw" priority />
         <div style={{position:'absolute',inset:0,background:'linear-gradient(0deg,rgba(0,0,0,0.96) 0%,rgba(0,0,0,0.4) 50%,rgba(0,0,0,0.1) 100%)'}} />
@@ -47,27 +47,6 @@ export default function AboutPage() {
         <p style={{fontSize:10,fontWeight:700,letterSpacing:'0.14em',textTransform:'uppercase',color:'var(--gold)',marginBottom:6}}>The person behind the wheel</p>
         <h1 className="font-display" style={{fontSize:'clamp(2.5rem,8vw,7rem)',lineHeight:0.88}}>ABOUT{' '}<br /><span style={{color:'var(--gold)'}}>JAY</span></h1>
         <p style={{color:'rgba(255,255,255,0.4)',maxWidth:420,lineHeight:1.8,marginTop:10,fontSize:'clamp(12px,1.8vw,15px)'}}>Personal, professional, and passionate about showing you the best of Victoria, BC.</p>
-      </div>
-    </section>
-
-    {/* Experience */}
-    <section style={{background:'#080808',padding:'clamp(36px,5vw,60px) 0',borderBottom:'1px solid #141414'}}>
-      <div className="wrap" style={{maxWidth:900}}>
-        <h2 className="font-display" style={{fontSize:'clamp(1.6rem,3.5vw,2.6rem)',lineHeight:1,marginBottom:10}}>Jay’s Experience in Victoria</h2>
-        <p style={{fontSize:14,color:'rgba(255,255,255,0.55)',lineHeight:1.8,marginBottom:16}}>Before starting Book A Cab, Jay spent years driving, guiding and managing transportation across Victoria, BC:</p>
-        <ul style={{listStyle:'none',padding:0,display:'flex',flexDirection:'column',gap:10}}>
-          {[
-            'Worked as a Tour Operator for Olympix Transportation',
-            'On-call driver for L A Limousines',
-            'Tour guide for Victoria Coastal Tour, especially for special needs clients with mobility needs (wheelchair or walker) and seniors',
-            'Manager for Adanac Limousine',
-            'Dispatcher and chauffeur for Kiki Shuffle',
-          ].map(t=>(
-            <li key={t} style={{display:'flex',gap:10,fontSize:14,color:'rgba(255,255,255,0.65)',lineHeight:1.7}}>
-              <span style={{width:6,height:6,borderRadius:'50%',background:'var(--gold)',flexShrink:0,marginTop:9}} />{t}
-            </li>
-          ))}
-        </ul>
       </div>
     </section>
 
@@ -85,7 +64,8 @@ export default function AboutPage() {
             <p style={{fontSize:'clamp(13px,1.8vw,14px)',color:'rgba(255,255,255,0.45)',lineHeight:1.9,marginBottom:26}}>Victoria is a city I know deeply, and I love sharing it with visitors. The tours I run aren’t just rides — they’re experiences tailored to what you want to see.</p>
             <div style={{display:'flex',gap:10,flexWrap:'wrap'}}>
               <a href="mailto:1cab.victoria@gmail.com?subject=Book a Cab" className="btn-primary">✉ Email to Book with Jay</a>
-              <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noreferrer" className="btn-secondary">Leave a Review</a>
+              <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noreferrer" className="btn-secondary">Google Review</a>
+              <a href="https://www.tripadvisor.com/UserReviewEdit-g181772-d34500352-Explore_Victoria_BC_with_Private_Bus-Sidney_Victoria_Capital_Regional_District_Vancouver_Is.html" target="_blank" rel="noreferrer" className="btn-secondary">Review on TripAdvisor</a>
             </div>
           </div>
 
@@ -111,6 +91,28 @@ export default function AboutPage() {
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    {/* Experience */}
+    <section style={{background:'#080808',padding:'clamp(36px,5vw,60px) 0',borderBottom:'1px solid #141414'}}>
+      <div className="wrap" style={{maxWidth:900}}>
+        <h2 className="font-display" style={{fontSize:'clamp(1.6rem,3.5vw,2.6rem)',lineHeight:1,marginBottom:10}}>Jay’s Experience in Victoria</h2>
+        <p style={{fontSize:14,color:'rgba(255,255,255,0.55)',lineHeight:1.8,marginBottom:16}}>Before starting Book A Cab, Jay spent years driving, guiding and managing transportation across Victoria, BC:</p>
+        <ul style={{listStyle:'none',padding:0,display:'flex',flexDirection:'column',gap:10}}>
+          {[
+            'Worked as a Tour Operator for Olympix Transportation',
+            'On-call driver for L A Limousines',
+            'Tour guide for Victoria Coastal Tour, especially for special needs clients with mobility needs (wheelchair or walker) and seniors',
+            'Manager for Adanac Limousine',
+            'Dispatcher and chauffeur for Kiki Shuffle',
+            'School bus driver for St. Margaret’s Girls School',
+          ].map(t=>(
+            <li key={t} style={{display:'flex',gap:10,fontSize:14,color:'rgba(255,255,255,0.65)',lineHeight:1.7}}>
+              <span style={{width:6,height:6,borderRadius:'50%',background:'var(--gold)',flexShrink:0,marginTop:9}} />{t}
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
 
@@ -157,7 +159,7 @@ export default function AboutPage() {
             <div className="gold-bar" />
             <h3 className="font-display" style={{fontSize:'clamp(1.8rem,3vw,2.5rem)',marginBottom:20}}>SERVICE AREA</h3>
             <div className="area-grid">
-              {['Victoria Intl Airport (YYJ)','BC Ferries — Swartz Bay','Greater Victoria area','Saanich & Oak Bay','Langford & Colwood','Sidney & Peninsula','All BC outstation routes','Anywhere you need to go'].map(a=>(
+              {['Victoria Intl Airport (YYJ)','BC Ferries terminal (Swartz Bay)','Greater Victoria area','Saanich & Oak Bay','Langford & Colwood','Sidney & Peninsula','All BC outstation routes','Anywhere you need to go'].map(a=>(
                 <div key={a} style={{display:'flex',gap:9,alignItems:'flex-start',fontSize:'clamp(12px,1.5vw,13px)',color:'rgba(255,255,255,0.36)',lineHeight:1.5}}>
                   <div style={{width:5,height:5,borderRadius:'50%',background:'var(--gold)',flexShrink:0,marginTop:6}} />{a}
                 </div>
@@ -171,7 +173,10 @@ export default function AboutPage() {
             <div style={{width:36,height:1,background:'var(--gold)'}} />
             <p style={{fontSize:10,color:'rgba(255,255,255,0.22)',letterSpacing:'0.1em',textTransform:'uppercase'}}>Jaydeep Mohan · Book A Cab</p>
             <div style={{display:'flex',gap:3}}>{[1,2,3,4,5].map(i=><Star key={i} />)}</div>
-            <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:11,padding:'10px 18px',width:'fit-content'}}>Leave a Google Review</a>
+            <div style={{display:'flex',gap:8,flexWrap:'wrap'}}>
+              <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:11,padding:'10px 18px',width:'fit-content'}}>Leave a Google Review</a>
+              <a href="https://www.tripadvisor.com/UserReviewEdit-g181772-d34500352-Explore_Victoria_BC_with_Private_Bus-Sidney_Victoria_Capital_Regional_District_Vancouver_Is.html" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:11,padding:'10px 18px'}}>Review on TripAdvisor</a>
+            </div>
           </div>
         </div>
       </div>

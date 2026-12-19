@@ -17,8 +17,8 @@ export default function Page() {
       serviceType="Wine, cider and craft spirits lovers"
       eyebrow="4 to 6 hours · 1 to 20 guests"
       h1="Cowichan Valley Wine, Cider & Spirits Tour"
-      heroImg="/images/road.jpg"
-      heroAlt="Scenic drive to Cowichan Valley wineries from Victoria"
+      heroImg="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=1600&q=80"
+      heroAlt="Vineyard on a Cowichan Valley wine tour from Victoria"
       message="Hi Jay, I'm interested in the Cowichan Valley wine tour."
       intro={[
         'Spend 4 to 6 hours tasting wine, cider and craft spirits in the Cowichan Valley with a private driver from Victoria. Jay drives, so everyone in your group can relax and enjoy every tasting.',

@@ -4,7 +4,7 @@ import { pageMeta } from '@/lib/seo'
 export const metadata = pageMeta(
   '/airport-ferry-transfers',
   'Victoria Airport Transfer & Ferry Pickup | Book A Cab',
-  'Pre-booked private rides between Victoria Airport (YYJ), Swartz Bay ferry and your hotel or home. Luggage help, 1 to 20 passengers. Book with Jay.',
+  'Pre-booked private rides between Victoria Airport (YYJ), BC Ferries terminal (Swartz Bay) and your hotel or home. Luggage help, 1 to 20 passengers. Book with Jay.',
   true,
 )
 
@@ -18,11 +18,11 @@ export default function Page() {
       serviceType="Airport and ferry transfer"
       eyebrow="YYJ Airport · Swartz Bay · Tsawwassen"
       h1="Victoria Airport & Ferry Transfers"
-      heroImg="/images/airport.jpg"
+      heroImg="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1600&q=80"
       heroAlt="Private airport transfer car at Victoria International Airport (YYJ)"
       message="Hi Jay, I need an airport / ferry transfer."
       intro={[
-        'Pre-booked private rides between Victoria International Airport (YYJ), the BC Ferries terminals and your hotel, home or cruise. Jay tracks your flight, meets you with a name board and helps with your bags, so your trip in Victoria starts calm and on time.',
+        'Pre-booked private rides between Victoria International Airport (YYJ), the BC Ferries terminal (Swartz Bay) and your hotel, home or cruise. Jay tracks your flight, meets you with a name board and helps with your bags, so your trip in Victoria starts calm and on time.',
         'Book A Cab is not a dispatch company. When you book an airport or ferry transfer, you talk to Jay and Jay drives you. There is no app to download and no waiting in a taxi line after a long flight. Send your details once and your ride is ready when you land or when your ferry docks.',
         'We cover early morning departures and late-night arrivals, solo travellers and large groups. With vehicles for 1 to 20 passengers, families with car seats and luggage, sports teams and wedding guests can all travel together in one vehicle.',
       ]}
@@ -50,8 +50,8 @@ export default function Page() {
           h2: 'Pickup Points We Cover',
           items: [
             { text: 'Victoria International Airport (YYJ) arrivals and departures' },
-            { text: 'BC Ferries Swartz Bay terminal' },
-            { text: 'BC Ferries Tsawwassen terminal' },
+            { text: 'BC Ferries terminal (Swartz Bay)' },
+            { text: 'BC Ferries terminal (Tsawwassen)' },
             { text: 'Downtown Victoria hotels and the Inner Harbour' },
             { text: 'Homes across Greater Victoria' },
           ],
@@ -70,7 +70,7 @@ export default function Page() {
       faqs={[
         { q: 'What if my flight is late?', a: 'Jay tracks your flight in real time and adjusts your pickup time to your actual landing time. Just send your flight number when you book.' },
         { q: 'How far ahead should I book an airport transfer?', a: 'Please text at least 2 to 3 hours ahead with your pickup location, date, time, number of passengers and bags. For early morning flights and busy travel dates, booking earlier is best.' },
-        { q: 'Do you pick up from the Swartz Bay and Tsawwassen ferry terminals?', a: 'Yes. Jay picks up and drops off at BC Ferries Swartz Bay and Tsawwassen terminals. Send your sailing time when you book.' },
+        { q: 'Do you pick up from the Swartz Bay and Tsawwassen ferry terminals?', a: 'Yes. Jay picks up and drops off at the BC Ferries terminal (Swartz Bay) and the Tsawwassen terminal. Send your sailing time when you book.' },
         { q: 'Can you take a large group with a lot of luggage?', a: 'Yes. The high roof transit van seats up to 14 with extra luggage space, and the bus seats up to 20. Tell Jay how many people and bags you have so he can send the right vehicle.' },
         { q: 'Is a wheelchair accessible vehicle available for airport trips?', a: 'Yes. The wheelchair accessible van has a rear ramp and tie-downs and can be booked for airport and ferry transfers.' },
         { q: 'How much does an airport transfer cost?', a: 'The price depends on your pickup point, destination, time and vehicle. Contact Jay by call, text, WhatsApp or email for a quick quote.' },

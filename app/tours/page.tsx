@@ -2,7 +2,7 @@
 import Breadcrumbs from '@/components/Breadcrumbs'
 import JsonLd from '@/components/JsonLd'
 import { breadcrumbLd } from '@/lib/seo'
-import { useState, useRef } from 'react'
+import { useState, useRef, useEffect } from 'react'
 import Image from 'next/image'
 
 /* ── STOP DATA (images) ── */
@@ -71,6 +71,17 @@ export default function ToursPage() {
     setTimeout(() => stopsRef.current?.scrollIntoView({ behavior:'smooth', block:'start' }), 100)
   }
 
+  // Open a tour from a link such as /tours?tour=full
+  useEffect(() => {
+    const p = packages.find(x => x.id === new URLSearchParams(window.location.search).get('tour'))
+    if (!p) return
+    const t = setTimeout(() => {
+      setActivePkg(p)
+      setTimeout(() => stopsRef.current?.scrollIntoView({ behavior:'smooth', block:'start' }), 150)
+    }, 50)
+    return () => clearTimeout(t)
+  }, [])
+
   return (
     <>
     <style>{`
@@ -96,7 +107,7 @@ export default function ToursPage() {
     `}</style>
 
     {/* ── HERO ── */}
-    <section style={{height:'clamp(220px,36vw,400px)',position:'relative',display:'flex',alignItems:'flex-end',paddingBottom:36,overflow:'hidden'}}>
+    <section style={{minHeight:'clamp(220px,36vw,400px)',position:'relative',display:'flex',alignItems:'flex-end',paddingBottom:36,overflow:'hidden'}}>
       <div style={{position:'absolute',inset:0}}>
         <Image src="/tours/inner-harbour-day.webp" alt="Victoria BC Inner Harbour on a private city tour" fill style={{objectFit:'cover'}} sizes="100vw" priority />
         <div style={{position:'absolute',inset:0,background:'linear-gradient(0deg,rgba(0,0,0,0.92) 0%,rgba(0,0,0,0.22) 60%,rgba(0,0,0,0.5) 100%)'}} />
@@ -108,26 +119,6 @@ export default function ToursPage() {
         <p style={{fontSize:10,fontWeight:700,letterSpacing:'0.14em',textTransform:'uppercase',color:'var(--gold)',marginBottom:6}}>Explore Victoria your way</p>
         <h1 className="font-display" style={{fontSize:'clamp(2.2rem,7vw,5.5rem)',lineHeight:0.9}}>PRIVATE VICTORIA{' '}<br /><span style={{color:'var(--gold)'}}>CITY TOURS</span></h1>
         <p style={{color:'rgba(255,255,255,0.4)',fontSize:'clamp(12px,1.8vw,14px)',maxWidth:480,lineHeight:1.7,marginTop:8}}>Pick a tour below to see all the stops. Every tour is fully customizable.</p>
-      </div>
-    </section>
-
-    {/* ── WHAT MAKES OUR TOURS DIFFERENT ── */}
-    <section style={{background:'#080808',padding:'clamp(36px,5vw,56px) 0',borderBottom:'1px solid #141414'}}>
-      <div className="wrap" style={{maxWidth:960}}>
-        <h2 className="font-display" style={{fontSize:'clamp(1.6rem,4vw,2.8rem)',lineHeight:1,marginBottom:18,textAlign:'center'}}>MORE THAN SIGHTSEEING</h2>
-        <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(220px,1fr))',gap:12}}>
-          {[
-            ['Guided storytelling','Guided story-telling and local insights about Victoria’s history, people and hidden gems.'],
-            ['Curated itineraries','Specially curated, highly customizable itineraries rather than point-to-point sightseeing.'],
-            ['Mic & commentary tours','Your driver is equipped with a microphone or PA system, so everyone on board enjoys a seamless experience.'],
-            ['Private & black car service','Private tours, private guide, black chauffeur service and black car service.'],
-          ].map(([t,d])=>(
-            <div key={t} style={{border:'1px solid rgba(245,166,35,0.18)',background:'rgba(245,166,35,0.04)',padding:'16px 18px',borderRadius:2}}>
-              <h3 style={{fontSize:14,fontWeight:700,color:'var(--gold)',marginBottom:6}}>{t}</h3>
-              <p style={{fontSize:13,color:'rgba(255,255,255,0.6)',lineHeight:1.7}}>{d}</p>
-            </div>
-          ))}
-        </div>
       </div>
     </section>
 
@@ -174,6 +165,26 @@ export default function ToursPage() {
           <p style={{fontSize:'clamp(11px,1.3vw,12px)',color:'rgba(255,255,255,0.2)',lineHeight:1.7}}>
             <strong style={{color:'rgba(245,166,35,0.5)'}}>ALL TOURS are customizable</strong> — tell Jay what you want to see, and he will make it happen.
           </p>
+        </div>
+      </div>
+    </section>
+
+    {/* ── WHAT MAKES OUR TOURS DIFFERENT ── */}
+    <section style={{background:'#080808',padding:'clamp(36px,5vw,56px) 0',borderBottom:'1px solid #141414'}}>
+      <div className="wrap" style={{maxWidth:960}}>
+        <h2 className="font-display" style={{fontSize:'clamp(1.6rem,4vw,2.8rem)',lineHeight:1,marginBottom:18,textAlign:'center'}}>MORE THAN SIGHTSEEING</h2>
+        <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(220px,1fr))',gap:12}}>
+          {[
+            ['Guided storytelling','Guided story-telling and local insights about Victoria’s history, people and hidden gems.'],
+            ['Curated itineraries','Specially curated, highly customizable itineraries rather than point-to-point sightseeing.'],
+            ['Mic & commentary tours','Your driver is equipped with a microphone or PA system, so everyone on board enjoys a seamless experience.'],
+            ['Private & black car service','Private tours, private guide, black chauffeur service and black car service.'],
+          ].map(([t,d])=>(
+            <div key={t} style={{border:'1px solid rgba(245,166,35,0.18)',background:'rgba(245,166,35,0.04)',padding:'16px 18px',borderRadius:2}}>
+              <h3 style={{fontSize:14,fontWeight:700,color:'var(--gold)',marginBottom:6}}>{t}</h3>
+              <p style={{fontSize:13,color:'rgba(255,255,255,0.6)',lineHeight:1.7}}>{d}</p>
+            </div>
+          ))}
         </div>
       </div>
     </section>

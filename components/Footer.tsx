@@ -52,6 +52,7 @@ export default function Footer() {
             <a href="sms:+12509868284" style={{display:'block',fontSize:12,color:'#a8a8a8',textDecoration:'none',marginBottom:6}}>💬 Text +1 (250) 986-8284</a>
             <a href="mailto:1cab.victoria@gmail.com" style={{display:'block',fontSize:12,color:'#a8a8a8',textDecoration:'none',wordBreak:'break-all',marginBottom:6}}>✉ 1cab.victoria@gmail.com</a>
             <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noreferrer" style={{display:'block',fontSize:12,color:'#a8a8a8',textDecoration:'none'}}>⭐ Review us on Google</a>
+            <a href="https://www.tripadvisor.com/UserReviewEdit-g181772-d34500352-Explore_Victoria_BC_with_Private_Bus-Sidney_Victoria_Capital_Regional_District_Vancouver_Is.html" target="_blank" rel="noreferrer" style={{display:'block',fontSize:12,color:'#a8a8a8',textDecoration:'none',marginTop:6}}>🦉 Review us on TripAdvisor</a>
           </div>
         </div>
         <div className="footer-bot" style={{borderTop:'1px solid #111',paddingTop:18}}>

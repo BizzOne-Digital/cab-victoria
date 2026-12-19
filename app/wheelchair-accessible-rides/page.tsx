@@ -47,7 +47,7 @@ export default function Page() {
           h2: 'Where We Go',
           items: [
             { text: 'Medical, dental and therapy appointments across Greater Victoria' },
-            { text: 'Victoria International Airport (YYJ) and the BC Ferries terminals' },
+            { text: 'Victoria International Airport (YYJ) and the BC Ferries terminal (Swartz Bay)' },
             { text: 'Family visits, shopping and social outings' },
             { text: 'Events, weddings and celebrations' },
             { text: 'Accessible private city tours of Victoria' },
