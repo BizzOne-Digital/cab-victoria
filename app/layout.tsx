@@ -4,6 +4,7 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import Analytics from '@/components/Analytics'
 import ReachOutPopup from '@/components/ReachOutPopup'
+import Splash from '@/components/Splash'
 import { Bebas_Neue, Outfit } from 'next/font/google'
 
 const bebas = Bebas_Neue({ weight: '400', subsets: ['latin'], display: 'swap', variable: '--font-bebas' })
@@ -28,6 +29,7 @@ export const metadata: Metadata = {
     description: HOME_DESC,
   },
   twitter: { card: 'summary_large_image' },
+  icons: { apple: '/apple-icon.png' },
 }
 
 const jsonLd = {
@@ -40,6 +42,7 @@ const jsonLd = {
       alternateName: ['Book A Cab', 'BookaCab', 'bookacab.ca'],
       url: SITE,
       image: `${SITE}/opengraph-image`,
+      logo: `${SITE}/logo.png`,
       email: '1cab.victoria@gmail.com',
       telephone: '+1-250-986-8284',
       founder: { '@type': 'Person', name: 'Jaydeep Mohan' },
@@ -63,6 +66,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en-CA" className={`${bebas.variable} ${outfit.variable}`}>
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <Splash />
         <Navbar />
         <main style={{ minHeight: '100vh' }}>
           {children}

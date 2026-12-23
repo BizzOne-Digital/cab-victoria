@@ -1,5 +1,6 @@
 'use client'
 import Link from 'next/link'
+import Image from 'next/image'
 
 export default function Footer() {
   return (
@@ -14,7 +15,9 @@ export default function Footer() {
       <div className="wrap">
         <div className="footer-g">
           <div>
-            <div className="font-display" style={{fontSize:'1.8rem',color:'var(--gold)',marginBottom:8}}>BOOK A CAB</div>
+            <div style={{display:'inline-flex',background:'#fff',borderRadius:6,padding:'6px 10px',marginBottom:10}}>
+              <Image src="/logo.png" alt="Book A Cab Victoria logo" width={90} height={70} style={{height:64,width:'auto'}} />
+            </div>
             <p style={{fontSize:12,color:'#a8a8a8',lineHeight:1.8}}>Assured service at all times.<br />Victoria, BC, Canada</p>
             <p style={{fontSize:11,color:'#8a8a8a',marginTop:8,lineHeight:1.7}}>Text 2–3 hrs ahead with pickup location, date/time & destination</p>
           </div>

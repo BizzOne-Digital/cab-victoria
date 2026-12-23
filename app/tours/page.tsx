@@ -34,6 +34,7 @@ const tour1 = ['Dallas Waterfront','Mile 0','Terry Fox Statue','Beacon Hill Park
 const tour2Extra = ['Craigdarroch Castle','Government House','Inner Harbour','Bastion Square']
 const tour3Extra = ['Mt. Tolmie','Gorge Waterway','Japanese Garden']
 const tour4 = ['Butchart Gardens','Dallas Waterfront','Mile 0','Terry Fox Statue','China Town','Johnson Bridge','Empress Hotel','Parliament Building',"Fisherman's Wharf"]
+const xmasStops = ['Parliament Building','Empress Hotel','Inner Harbour','Johnson Bridge','China Town','Bastion Square',"Fisherman's Wharf",'Butchart Gardens']
 const allNames = [...new Set([...tour1,...tour2Extra,...tour3Extra,'Butchart Gardens'])]
 
 type Pkg = { id:string; label:string; hours:string; tag:string; stops:string[]; desc:string; img:string; highlight:string }
@@ -59,6 +60,10 @@ const packages: Pkg[] = [
    desc:'Every stop. Every garden. Every viewpoint. The ultimate Victoria experience with no rush.',
    img:'/tours/inner-harbour-day.webp',
    highlight:'All stops · No rush · Ultimate experience'},
+  {id:'xmas',label:'🎄',hours:'Evening',tag:'Christmas Lights Tour',stops:xmasStops,
+   desc:'See Victoria sparkle for the holidays: the Parliament Buildings, Empress Hotel and Inner Harbour lit up at night, festive downtown streets and Butchart Gardens Christmas lights.',
+   img:'/tours/parliament-night.jpg',
+   highlight:'8 stops · Evening tour · Holiday season'},
 ]
 
 export default function ToursPage() {
@@ -68,6 +73,7 @@ export default function ToursPage() {
 
   const selectPkg = (p: Pkg) => {
     setActivePkg(p)
+    if (p.id === 'xmas') setMode('night')
     setTimeout(() => stopsRef.current?.scrollIntoView({ behavior:'smooth', block:'start' }), 100)
   }
 
@@ -77,6 +83,7 @@ export default function ToursPage() {
     if (!p) return
     const t = setTimeout(() => {
       setActivePkg(p)
+      if (p.id === 'xmas') setMode('night')
       setTimeout(() => stopsRef.current?.scrollIntoView({ behavior:'smooth', block:'start' }), 150)
     }, 50)
     return () => clearTimeout(t)
@@ -143,7 +150,7 @@ export default function ToursPage() {
                 <div style={{position:'absolute',inset:0,background:'linear-gradient(0deg,rgba(0,0,0,0.7) 0%,rgba(0,0,0,0.05) 50%)'}} />
                 <div className="pkg-card-hours">
                   <span>{p.label}</span>
-                  <small>{p.id==='full' ? 'day' : p.label==='1' ? 'hour' : 'hours'}</small>
+                  <small>{p.id==='xmas' ? 'lights' : p.id==='full' ? 'day' : p.label==='1' ? 'hour' : 'hours'}</small>
                 </div>
               </div>
               <div className="pkg-card-body">
