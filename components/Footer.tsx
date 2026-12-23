@@ -15,8 +15,12 @@ export default function Footer() {
       <div className="wrap">
         <div className="footer-g">
           <div>
-            <div style={{display:'inline-flex',background:'#fff',borderRadius:6,padding:'6px 10px',marginBottom:10}}>
-              <Image src="/logo.png" alt="Book A Cab Victoria logo" width={90} height={70} style={{height:64,width:'auto'}} />
+            <div style={{display:'flex',alignItems:'center',gap:10,marginBottom:10}}>
+              <Image src="/logo-icon.png" alt="Book A Cab Victoria logo" width={152} height={200} style={{height:56,width:'auto'}} />
+              <span style={{display:'flex',flexDirection:'column',lineHeight:1}}>
+                <span className="font-display" style={{fontSize:'1.7rem',color:'#fff',letterSpacing:'0.04em'}}>Book A Cab</span>
+                <span style={{fontSize:9,fontWeight:700,letterSpacing:'0.22em',textTransform:'uppercase',color:'var(--gold)',marginTop:2}}>Victoria</span>
+              </span>
             </div>
             <p style={{fontSize:12,color:'#a8a8a8',lineHeight:1.8}}>Assured service at all times.<br />Victoria, BC, Canada</p>
             <p style={{fontSize:11,color:'#8a8a8a',marginTop:8,lineHeight:1.7}}>Text 2–3 hrs ahead with pickup location, date/time & destination</p>

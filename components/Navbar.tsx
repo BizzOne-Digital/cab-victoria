@@ -102,10 +102,11 @@ export default function Navbar() {
         {/* Main nav */}
         <nav style={{maxWidth:1200,margin:'0 auto',padding:'0 24px',display:'flex',alignItems:'center',justifyContent:'space-between',height:60}}>
           <Link href="/" style={{textDecoration:'none',display:'flex',alignItems:'center',gap:10}}>
-            <span className="nb-logo" style={{display:'flex',alignItems:'center',background:'#fff',borderRadius:6,padding:'3px 6px'}}>
-              <Image src="/logo.png" alt="Book A Cab Victoria logo" width={62} height={48} priority style={{height:46,width:'auto'}} />
+            <Image src="/logo-icon.png" alt="Book A Cab Victoria logo" width={152} height={200} priority className="nb-logo" style={{height:48,width:'auto',filter:'drop-shadow(0 2px 8px rgba(0,0,0,0.4))'}} />
+            <span style={{display:'flex',flexDirection:'column',lineHeight:1}}>
+              <span className="font-display" style={{fontSize:'1.55rem',color:'#fff',letterSpacing:'0.04em'}}>Book A Cab</span>
+              <span style={{fontSize:9,fontWeight:700,letterSpacing:'0.22em',textTransform:'uppercase',color:'var(--gold)',marginTop:2}}>Victoria</span>
             </span>
-            <span style={{fontSize:11,fontWeight:700,letterSpacing:'0.12em',textTransform:'uppercase',color:'rgba(255,255,255,0.8)',lineHeight:1.3}}>Book A Cab<br />Victoria</span>
           </Link>
 
           {/* Desktop links */}
