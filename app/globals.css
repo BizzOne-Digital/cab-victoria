@@ -55,8 +55,8 @@ body {
 @media (max-width: 640px) { .wrap { padding: 0 16px; } }
 
 /* ── Below fixed nav ── */
-.page-hero { padding-top: 130px; }
-@media (max-width: 768px) { .page-hero { padding-top: 80px; } }
+.page-hero { padding-top: 140px; }
+@media (max-width: 768px) { .page-hero { padding-top: 96px; } }
 
 /* ── Animations ── */
 @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }

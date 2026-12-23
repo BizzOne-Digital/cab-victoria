@@ -67,7 +67,7 @@ export default function Home() {
     `}</style>
 
     {/* ── HERO ── */}
-    <section style={{minHeight:'100svh',position:'relative',display:'flex',alignItems:'center',paddingTop:80,paddingBottom:60}}>
+    <section style={{minHeight:'100svh',position:'relative',display:'flex',alignItems:'center',paddingTop:'clamp(110px,13vw,150px)',paddingBottom:60}}>
       <div style={{position:'absolute',inset:0,zIndex:0}}>
         <Image src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=1600&q=85" alt="Private driver on the road in Victoria BC" fill style={{objectFit:'cover'}} sizes="100vw" priority />
         <div style={{position:'absolute',inset:0,background:'linear-gradient(90deg,rgba(0,0,0,0.93) 0%,rgba(0,0,0,0.6) 55%,rgba(0,0,0,0.2) 100%)'}} />

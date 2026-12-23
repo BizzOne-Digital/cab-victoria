@@ -53,7 +53,7 @@ export default function Navbar() {
         .nb-dd-inner { background:rgba(10,10,10,0.98); border:1px solid rgba(245,166,35,0.2); border-radius:4px; padding:6px 0; min-width:230px; box-shadow:0 8px 28px rgba(0,0,0,0.6); }
         .nb-dd-link { display:block; padding:9px 16px; font-size:12px; font-weight:600; color:#bbb; text-decoration:none; white-space:nowrap; }
         .nb-dd-link:hover { background:rgba(245,166,35,0.08); color:var(--gold); }
-        .fab-wrap { position:fixed; top:72px; right:18px; z-index:999; }
+        .fab-wrap { position:fixed; top:110px; right:18px; z-index:999; }
         .fab-btn { width:44px; height:44px; border-radius:50%; background:var(--gold); border:none; cursor:pointer; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 14px rgba(245,166,35,0.35); transition:transform 0.2s; }
         .fab-btn:hover { transform:scale(1.08); }
         .fab-menu { position:absolute; top:52px; right:0; background:rgba(15,15,15,0.98); border:1px solid rgba(245,166,35,0.2); border-radius:6px; padding:8px 0; min-width:180px; backdrop-filter:blur(12px); box-shadow:0 8px 28px rgba(0,0,0,0.6); }
@@ -63,7 +63,7 @@ export default function Navbar() {
           .nb-topbar  { display:none !important; }
           .nb-desktop { display:none !important; }
           .nb-burger  { display:flex !important; }
-          .fab-wrap   { top:68px; right:14px; }
+          .fab-wrap   { top:78px; right:14px; }
         }
       `}</style>
 
@@ -100,7 +100,7 @@ export default function Navbar() {
         </div>
 
         {/* Main nav */}
-        <nav style={{maxWidth:1200,margin:'0 auto',padding:'0 24px',display:'flex',alignItems:'center',justifyContent:'space-between',height:60}}>
+        <nav style={{maxWidth:1200,margin:'0 auto',padding:'0 24px',display:'flex',alignItems:'center',justifyContent:'space-between',height:68}}>
           <Link href="/" style={{textDecoration:'none',display:'flex',alignItems:'center',gap:10}}>
             <Image src="/logo-icon.png" alt="Book A Cab Victoria logo" width={152} height={200} priority className="nb-logo" style={{height:48,width:'auto',filter:'drop-shadow(0 2px 8px rgba(0,0,0,0.4))'}} />
             <span style={{display:'flex',flexDirection:'column',lineHeight:1}}>
