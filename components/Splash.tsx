@@ -1,21 +1,14 @@
 /**
  * Logo intro on the first page load of a visit, logo in the centre with the
- * business-card motion underneath: plane, traveller, wheelchair and a dotted line. Pure CSS with a tiny inline
- * script that skips it on later loads in the same visit. About 3 s, and page text is
+ * business-card motion underneath: plane, traveller, wheelchair and a dotted line. Pure CSS. Rendered from app/template.tsx,
+ * so it plays on every page load and every page change. About 3 s, and page text is
  * always in the HTML.
  */
 export default function Splash() {
   return (
     <>
-      <script
-        dangerouslySetInnerHTML={{
-          __html:
-            "try{if(sessionStorage.getItem('bac_splash')){document.documentElement.classList.add('no-splash')}else{sessionStorage.setItem('bac_splash','1')}}catch(e){}",
-        }}
-      />
       <div className="splash" aria-hidden="true">
         <style>{`
-          .no-splash .splash { display:none }
           .splash { position:fixed; inset:0; z-index:5000; background:#fff; display:flex; align-items:center; justify-content:center; overflow:hidden;
             pointer-events:none; animation: sp-out .45s ease 2.5s forwards; }
           .sp-wrap { display:flex; flex-direction:column; align-items:center; gap:clamp(14px,3vh,26px); padding:0 16px; }
