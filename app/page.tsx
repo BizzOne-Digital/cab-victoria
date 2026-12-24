@@ -91,7 +91,7 @@ export default function Home() {
           </p>
 
           <p style={{fontSize:'clamp(13px,2vw,16px)',color:'rgba(255,255,255,0.5)',lineHeight:1.8,maxWidth:480,marginBottom:28}}>
-            Book A Cab Victoria is a private driver service in Victoria, BC, run by Jay: airport pickups, city tours, long trips and wheelchair accessible vans. 1 to 20 passengers. Jay drives personally.
+            Book A Cab Victoria is a private driver service in Victoria, BC, run by Jay. Book A Cab (in Victoria) offers airport pickups, city tours, long trips and wheelchair accessible vans. 1 to 20 passengers. Jay drives personally.
           </p>
 
           <div className="h-btns" style={{marginBottom:32}}>
@@ -135,7 +135,7 @@ export default function Home() {
             <span style={{position:'absolute',top:14,left:14,fontSize:9,fontWeight:700,letterSpacing:'0.08em',textTransform:'uppercase',background:'var(--gold)',color:'#000',padding:'4px 12px',borderRadius:2}}>♿ Main Service</span>
           </div>
           <div className="wc-body">
-            <h2 className="font-display" style={{fontSize:'clamp(1.6rem,3.5vw,2.8rem)',lineHeight:0.95,marginBottom:10,color:'#e8e8e8'}}>WHEELCHAIR<br /><span style={{color:'var(--gold)'}}>ACCESSIBLE</span></h2>
+            <h2 className="font-display" style={{fontSize:'clamp(1.6rem,3.5vw,2.8rem)',lineHeight:0.95,marginBottom:10,color:'#e8e8e8'}}>WHEELCHAIR{' '}<br /><span style={{color:'var(--gold)'}}>ACCESSIBLE</span></h2>
             <p style={{fontSize:'clamp(13px,1.8vw,15px)',color:'rgba(255,255,255,0.45)',lineHeight:1.8,marginBottom:16}}>Our van has a ramp, tie-downs for all wheelchair types, and Jay is trained to help. Available for every service — airport, tours, trips.</p>
             <div style={{display:'flex',flexDirection:'column',gap:7,marginBottom:20}}>
               {['Rear ramp access — easy roll-on, roll-off','Secure tie-downs for any wheelchair','Trained and caring driver','Airport, tours, trips — all services'].map(p=>(
@@ -207,7 +207,7 @@ export default function Home() {
           <div>
             <div className="gold-bar" />
             <p style={{fontSize:10,fontWeight:700,letterSpacing:'0.14em',textTransform:'uppercase',color:'var(--gold)',marginBottom:6}}>Explore Our Services</p>
-            <h2 className="font-display" style={{fontSize:'clamp(1.8rem,4vw,3.5rem)',lineHeight:0.95,marginBottom:18}}>CITY<br />TOURS</h2>
+            <h2 className="font-display" style={{fontSize:'clamp(1.8rem,4vw,3.5rem)',lineHeight:0.95,marginBottom:18}}>CITY{' '}<br />TOURS</h2>
             <p style={{fontSize:'clamp(13px,1.8vw,15px)',color:'rgba(255,255,255,0.4)',lineHeight:1.9,marginBottom:18}}>Pick how long you want. See every stop with day and night photos before you book.</p>
             <div style={{display:'flex',flexDirection:'column',gap:8,marginBottom:24}}>
               {["1 hour Express tour","Victoria City Highlights 2 hours","Grand City Tour 3 hours","Victoria Garden Tour 4 hours","Full day Tour"].map(t=>(
@@ -282,7 +282,7 @@ export default function Home() {
         <div className="why-grid">
           <div>
             <div className="gold-bar" />
-            <h2 className="font-display" style={{fontSize:'clamp(1.8rem,4vw,3.5rem)',lineHeight:0.95,marginBottom:18}}>WHY BOOK<br />WITH JAY?</h2>
+            <h2 className="font-display" style={{fontSize:'clamp(1.8rem,4vw,3.5rem)',lineHeight:0.95,marginBottom:18}}>WHY BOOK{' '}<br />WITH JAY?</h2>
             <p style={{fontSize:'clamp(13px,1.8vw,15px)',color:'rgba(255,255,255,0.4)',lineHeight:1.9,marginBottom:22}}>When you call, Jay answers. When you book, Jay drives. No middleman. Just one person who takes care of everything.</p>
             <div style={{display:'flex',flexDirection:'column',gap:14,marginBottom:26}}>
               {[['Always on time','Your flight is tracked. Route is planned. Jay is always early.'],['You talk to Jay directly','No call centres. No dispatchers. Jay picks up the phone.'],['Wheelchair ready','Ramp van with tie-downs always available. No extra cost.'],['Assured service','Not just words — a promise Jay keeps every single ride.']].map(([t,d])=>(
@@ -306,10 +306,10 @@ export default function Home() {
             <div style={{display:'flex',gap:3,justifyContent:'center',marginBottom:22}}>{[1,2,3,4,5].map(i=><Star key={i} />)}</div>
             <p style={{fontSize:10,fontWeight:700,letterSpacing:'0.1em',textTransform:'uppercase',color:'rgba(255,255,255,0.25)',marginBottom:12}}>Leave a Review</p>
             <div style={{display:'flex',gap:8,justifyContent:'center',flexWrap:'wrap'}}>
-              <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:10,padding:'8px 14px'}}>⭐ Google</a>
-              <a href="https://www.tripadvisor.com/UserReviewEdit-g181772-d34500352-Explore_Victoria_BC_with_Private_Bus-Sidney_Victoria_Capital_Regional_District_Vancouver_Is.html" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:10,padding:'8px 14px'}}>Tripadvisor</a>
-              <a href="https://www.viator.com/tours/Vancouver-Island/Personalized-Victoria-City-Tours-and-Accessible-Transportation/d30423-5664162P3" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:10,padding:'8px 14px'}}>Viator</a>
-              <a href="https://g.page/r/CU7QJF11gO34EBI" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:10,padding:'8px 14px'}}>Read Google Reviews</a>
+              <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noopener noreferrer" className="btn-secondary" style={{fontSize:10,padding:'8px 14px'}}>⭐ Google</a>
+              <a href="https://www.tripadvisor.com/UserReviewEdit-g181772-d34500352-Explore_Victoria_BC_with_Private_Bus-Sidney_Victoria_Capital_Regional_District_Vancouver_Is.html" target="_blank" rel="noopener noreferrer" className="btn-secondary" style={{fontSize:10,padding:'8px 14px'}}>Tripadvisor</a>
+              <a href="https://www.viator.com/tours/Vancouver-Island/Personalized-Victoria-City-Tours-and-Accessible-Transportation/d30423-5664162P3" target="_blank" rel="noopener noreferrer" className="btn-secondary" style={{fontSize:10,padding:'8px 14px'}}>Viator</a>
+              <a href="https://g.page/r/CU7QJF11gO34EBI" target="_blank" rel="noopener noreferrer" className="btn-secondary" style={{fontSize:10,padding:'8px 14px'}}>Read Google Reviews</a>
             </div>
           </div>
         </div>
@@ -318,7 +318,7 @@ export default function Home() {
 
     {/* ── CTA ── */}
     <section style={{background:'#080808',padding:'clamp(48px,7vw,80px) 24px',borderTop:'1px solid #1a1a1a',textAlign:'center'}}>
-      <h2 className="font-display" style={{fontSize:'clamp(2.2rem,8vw,5rem)',lineHeight:0.9,marginBottom:12}}>READY TO<br /><span style={{color:'var(--gold)'}}>RIDE?</span></h2>
+      <h2 className="font-display" style={{fontSize:'clamp(2.2rem,8vw,5rem)',lineHeight:0.9,marginBottom:12}}>READY TO{' '}<br /><span style={{color:'var(--gold)'}}>RIDE?</span></h2>
       <p style={{fontSize:'clamp(12px,1.8vw,14px)',color:'rgba(255,255,255,0.3)',lineHeight:1.8,maxWidth:380,margin:'0 auto 28px'}}>Text 2–3 hrs ahead with pickup location, date/time, number of passengers and bags & where you are going.</p>
       <div style={{display:'flex',gap:10,justifyContent:'center',flexWrap:'wrap'}}>
         <a href="mailto:1cab.victoria@gmail.com?subject=Book a Cab" className="btn-primary">✉ Email</a>

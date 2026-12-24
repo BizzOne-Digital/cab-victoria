@@ -47,7 +47,7 @@ export default function FleetPage() {
         <div className="gold-bar" />
         <p style={{fontSize:10,fontWeight:700,letterSpacing:'0.14em',textTransform:'uppercase',color:'var(--gold)',marginBottom:6}}>1 to 20 passengers</p>
         <h1 className="font-display" style={{fontSize:'clamp(2.5rem,8vw,7rem)',lineHeight:0.88}}>OUR{' '}<br /><span style={{color:'var(--gold)'}}>FLEET</span></h1>
-        <p style={{color:'rgba(255,255,255,0.4)',maxWidth:460,lineHeight:1.8,marginTop:10,fontSize:'clamp(12px,1.8vw,15px)'}}>Seven vehicle types for every occasion. Well-maintained, clean, and driven personally by Jay.</p>
+        <p style={{color:'rgba(255,255,255,0.4)',maxWidth:460,lineHeight:1.8,marginTop:10,fontSize:'clamp(12px,1.8vw,15px)'}}>The Book A Cab (in Victoria) fleet: vehicle types for every occasion. Well-maintained, clean, and driven personally by Jay.</p>
       </div>
     </section>
 

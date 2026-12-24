@@ -46,7 +46,7 @@ export default function AboutPage() {
         <div className="gold-bar" />
         <p style={{fontSize:10,fontWeight:700,letterSpacing:'0.14em',textTransform:'uppercase',color:'var(--gold)',marginBottom:6}}>The person behind the wheel</p>
         <h1 className="font-display" style={{fontSize:'clamp(2.5rem,8vw,7rem)',lineHeight:0.88}}>ABOUT{' '}<br /><span style={{color:'var(--gold)'}}>JAY</span></h1>
-        <p style={{color:'rgba(255,255,255,0.4)',maxWidth:420,lineHeight:1.8,marginTop:10,fontSize:'clamp(12px,1.8vw,15px)'}}>Personal, professional, and passionate about showing you the best of Victoria, BC.</p>
+        <p style={{color:'rgba(255,255,255,0.4)',maxWidth:420,lineHeight:1.8,marginTop:10,fontSize:'clamp(12px,1.8vw,15px)'}}>Jay runs Book A Cab (in Victoria): personal, professional, and passionate about showing you the best of Victoria, BC.</p>
       </div>
     </section>
 
@@ -58,14 +58,14 @@ export default function AboutPage() {
             <div className="gold-bar" />
             <h2 className="font-display" style={{fontSize:'clamp(1.8rem,3vw,2.8rem)',lineHeight:0.95,marginBottom:6}}>JAYDEEP MOHAN</h2>
             <p style={{fontSize:11,color:'var(--gold)',letterSpacing:'0.08em',textTransform:'uppercase',marginBottom:14}}>Personal Driver · Victoria, BC</p>
-            <a href="https://www.facebook.com/share/p/1CaYZaLGex/" target="_blank" rel="noreferrer" style={{display:'inline-flex',alignItems:'center',gap:8,background:'rgba(245,166,35,0.12)',border:'1px solid var(--gold)',color:'var(--gold)',padding:'8px 14px',borderRadius:2,fontSize:12,fontWeight:700,letterSpacing:'0.04em',textDecoration:'none',marginBottom:22}}>🏆 Victoria Hospitality Award Winner ↗</a>
+            <a href="https://www.facebook.com/share/p/1CaYZaLGex/" target="_blank" rel="noopener noreferrer" style={{display:'inline-flex',alignItems:'center',gap:8,background:'rgba(245,166,35,0.12)',border:'1px solid var(--gold)',color:'var(--gold)',padding:'8px 14px',borderRadius:2,fontSize:12,fontWeight:700,letterSpacing:'0.04em',textDecoration:'none',marginBottom:22}}>🏆 Victoria Hospitality Award Winner ↗</a>
             <p style={{fontSize:'clamp(13px,1.8vw,14px)',color:'rgba(255,255,255,0.45)',lineHeight:1.9,marginBottom:14}}>Hi, I’m Jay — a dedicated personal driver based in Victoria, BC. I built Book A Cab service in Victoria on a simple belief: every ride should feel safe, comfortable, and personal.</p>
             <p style={{fontSize:'clamp(13px,1.8vw,14px)',color:'rgba(255,255,255,0.45)',lineHeight:1.9,marginBottom:14}}>Whether you need a quick airport run, a stretch limousine for your wedding, a wheelchair-accessible vehicle, or a guided city tour — I handle it all with the same professionalism and care.</p>
             <p style={{fontSize:'clamp(13px,1.8vw,14px)',color:'rgba(255,255,255,0.45)',lineHeight:1.9,marginBottom:26}}>Victoria is a city I know deeply, and I love sharing it with visitors. The tours I run aren’t just rides — they’re experiences tailored to what you want to see.</p>
             <div style={{display:'flex',gap:10,flexWrap:'wrap'}}>
               <a href="mailto:1cab.victoria@gmail.com?subject=Book a Cab" className="btn-primary">✉ Email to Book with Jay</a>
-              <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noreferrer" className="btn-secondary">Google Review</a>
-              <a href="https://www.tripadvisor.com/UserReviewEdit-g181772-d34500352-Explore_Victoria_BC_with_Private_Bus-Sidney_Victoria_Capital_Regional_District_Vancouver_Is.html" target="_blank" rel="noreferrer" className="btn-secondary">Review on TripAdvisor</a>
+              <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noopener noreferrer" className="btn-secondary">Google Review</a>
+              <a href="https://www.tripadvisor.com/UserReviewEdit-g181772-d34500352-Explore_Victoria_BC_with_Private_Bus-Sidney_Victoria_Capital_Regional_District_Vancouver_Is.html" target="_blank" rel="noopener noreferrer" className="btn-secondary">Review on TripAdvisor</a>
             </div>
           </div>
 
@@ -174,8 +174,8 @@ export default function AboutPage() {
             <p style={{fontSize:10,color:'rgba(255,255,255,0.22)',letterSpacing:'0.1em',textTransform:'uppercase'}}>Jaydeep Mohan · Book A Cab</p>
             <div style={{display:'flex',gap:3}}>{[1,2,3,4,5].map(i=><Star key={i} />)}</div>
             <div style={{display:'flex',gap:8,flexWrap:'wrap'}}>
-              <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:11,padding:'10px 18px',width:'fit-content'}}>Leave a Google Review</a>
-              <a href="https://www.tripadvisor.com/UserReviewEdit-g181772-d34500352-Explore_Victoria_BC_with_Private_Bus-Sidney_Victoria_Capital_Regional_District_Vancouver_Is.html" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:11,padding:'10px 18px'}}>Review on TripAdvisor</a>
+              <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noopener noreferrer" className="btn-secondary" style={{fontSize:11,padding:'10px 18px',width:'fit-content'}}>Leave a Google Review</a>
+              <a href="https://www.tripadvisor.com/UserReviewEdit-g181772-d34500352-Explore_Victoria_BC_with_Private_Bus-Sidney_Victoria_Capital_Regional_District_Vancouver_Is.html" target="_blank" rel="noopener noreferrer" className="btn-secondary" style={{fontSize:11,padding:'10px 18px'}}>Review on TripAdvisor</a>
             </div>
           </div>
         </div>

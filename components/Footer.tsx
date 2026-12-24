@@ -22,7 +22,7 @@ export default function Footer() {
                 <span style={{fontSize:9,fontWeight:700,letterSpacing:'0.22em',textTransform:'uppercase',color:'var(--gold)',marginTop:2}}>Victoria</span>
               </span>
             </div>
-            <p style={{fontSize:12,color:'#a8a8a8',lineHeight:1.8}}>Assured service at all times.<br />Victoria, BC, Canada</p>
+            <p style={{fontSize:12,color:'#a8a8a8',lineHeight:1.8}}>Assured service at all times.{' '}<br />Victoria, BC, Canada</p>
             <p style={{fontSize:11,color:'#8a8a8a',marginTop:8,lineHeight:1.7}}>Text 2–3 hrs ahead with pickup location, date/time & destination</p>
           </div>
           <div>
@@ -58,12 +58,12 @@ export default function Footer() {
             <a href="tel:+12509868284" style={{display:'block',fontSize:12,color:'#a8a8a8',textDecoration:'none',marginBottom:6}}>📞 +1 (250) 986-8284</a>
             <a href="sms:+12509868284" style={{display:'block',fontSize:12,color:'#a8a8a8',textDecoration:'none',marginBottom:6}}>💬 Text +1 (250) 986-8284</a>
             <a href="mailto:1cab.victoria@gmail.com" style={{display:'block',fontSize:12,color:'#a8a8a8',textDecoration:'none',wordBreak:'break-all',marginBottom:6}}>✉ 1cab.victoria@gmail.com</a>
-            <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noreferrer" style={{display:'block',fontSize:12,color:'#a8a8a8',textDecoration:'none'}}>⭐ Review us on Google</a>
-            <a href="https://www.tripadvisor.com/UserReviewEdit-g181772-d34500352-Explore_Victoria_BC_with_Private_Bus-Sidney_Victoria_Capital_Regional_District_Vancouver_Is.html" target="_blank" rel="noreferrer" style={{display:'block',fontSize:12,color:'#a8a8a8',textDecoration:'none',marginTop:6}}>🦉 Review us on TripAdvisor</a>
+            <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noopener noreferrer" style={{display:'block',fontSize:12,color:'#a8a8a8',textDecoration:'none'}}>⭐ Review us on Google</a>
+            <a href="https://www.tripadvisor.com/UserReviewEdit-g181772-d34500352-Explore_Victoria_BC_with_Private_Bus-Sidney_Victoria_Capital_Regional_District_Vancouver_Is.html" target="_blank" rel="noopener noreferrer" style={{display:'block',fontSize:12,color:'#a8a8a8',textDecoration:'none',marginTop:6}}>🦉 Review us on TripAdvisor</a>
           </div>
         </div>
         <div className="footer-bot" style={{borderTop:'1px solid #111',paddingTop:18}}>
-          <span style={{fontSize:11,color:'#8a8a8a'}}>© {new Date().getFullYear()} Book A Cab Victoria · Jaydeep Mohan · Serving Victoria, BC · +1 (250) 986-8284</span>
+          <span style={{fontSize:11,color:'#8a8a8a'}}>© {new Date().getFullYear()} Book A Cab (in Victoria) · Book A Cab Victoria · Jaydeep Mohan · Serving Victoria, BC · +1 (250) 986-8284</span>
           <span style={{fontSize:11,color:'#8a8a8a'}}>Serving Victoria and Greater Victoria, BC</span>
         </div>
       </div>

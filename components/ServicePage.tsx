@@ -36,7 +36,7 @@ function BookButtons({ message, center }: { message: string; center?: boolean })
     <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', justifyContent: center ? 'center' : 'flex-start' }}>
       <a href={`mailto:${EMAIL}?subject=${m}`} className="btn-primary">✉ Email to Book a Cab</a>
       <a href={`sms:${PHONE_TEL}?body=${m}`} className="btn-secondary">💬 Text</a>
-      <a href={`https://wa.me/12509868284?text=${m}`} className="btn-secondary" target="_blank" rel="noreferrer">WhatsApp</a>
+      <a href={`https://wa.me/12509868284?text=${m}`} className="btn-secondary" target="_blank" rel="noopener noreferrer">WhatsApp</a>
       <a href={`tel:${PHONE_TEL}`} className="btn-secondary">📞 Call</a>
     </div>
   )

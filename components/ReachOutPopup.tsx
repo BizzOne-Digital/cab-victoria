@@ -22,23 +22,18 @@ export default function ReachOutPopup() {
   }, [])
 
   if (!show) return null
-  const btn = { display: 'block', padding: '12px', textAlign: 'center' as const, borderRadius: 4, fontSize: 13, fontWeight: 700, textDecoration: 'none' }
+  const btn = { display: 'block', padding: '9px 6px', textAlign: 'center' as const, borderRadius: 4, fontSize: 12, fontWeight: 700, textDecoration: 'none' }
   return (
-    <div role="dialog" aria-modal="true" aria-labelledby="reachout-title" onClick={() => setShow(false)}
-      style={{ position: 'fixed', inset: 0, zIndex: 2000, background: 'rgba(0,0,0,0.7)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 16 }}>
-      <div onClick={e => e.stopPropagation()}
-        style={{ position: 'relative', background: '#0f0f0f', border: '1px solid rgba(245,166,35,0.35)', borderRadius: 6, padding: '28px 22px 22px', maxWidth: 380, width: '100%', textAlign: 'center' }}>
-        <button onClick={() => setShow(false)} aria-label="Close" style={{ position: 'absolute', top: 8, right: 10, background: 'none', border: 'none', color: '#aaa', fontSize: 22, cursor: 'pointer' }}>×</button>
-        <h2 id="reachout-title" className="font-display" style={{ fontSize: '2rem', color: 'var(--gold)', marginBottom: 6 }}>Reach Out to Book</h2>
-        <p style={{ fontSize: 13, color: 'rgba(255,255,255,0.65)', lineHeight: 1.7, marginBottom: 18 }}>
-          Planning a ride or tour in Victoria? Send Jay your date, time, pickup and number of passengers. He replies personally.
-        </p>
-        <div style={{ display: 'grid', gap: 8 }}>
-          <a href="mailto:1cab.victoria@gmail.com?subject=Book a Cab" style={{ ...btn, background: 'var(--gold)', color: '#000' }}>✉ Email Jay</a>
-          <a href="sms:+12509868284" style={{ ...btn, background: '#1a1a1a', color: '#ddd', border: '1px solid #2a2a2a' }}>💬 Text</a>
-          <a href="https://wa.me/12509868284?text=Hi Jay, I'd like to book a ride." target="_blank" rel="noreferrer" style={{ ...btn, background: '#25D366', color: '#fff' }}>WhatsApp</a>
-          <a href="tel:+12509868284" style={{ ...btn, background: '#1a1a1a', color: '#ddd', border: '1px solid #2a2a2a' }}>📞 Call</a>
-        </div>
+    <div role="dialog" aria-labelledby="reachout-title"
+      style={{ position: 'fixed', right: 16, bottom: 16, left: 'auto', zIndex: 2000, width: 'min(320px, calc(100vw - 32px))', background: '#0f0f0f', border: '1px solid rgba(245,166,35,0.4)', borderRadius: 8, padding: '16px 16px 14px', boxShadow: '0 10px 30px rgba(0,0,0,0.5)' }}>
+      <button onClick={() => setShow(false)} aria-label="Close" style={{ position: 'absolute', top: 4, right: 6, width: 36, height: 36, background: 'none', border: 'none', color: '#bbb', fontSize: 22, cursor: 'pointer' }}>×</button>
+      <p id="reachout-title" style={{ fontSize: 15, fontWeight: 700, color: 'var(--gold)', marginBottom: 4, paddingRight: 28 }}>Reach out to book</p>
+      <p style={{ fontSize: 12, color: 'rgba(255,255,255,0.65)', lineHeight: 1.6, marginBottom: 12 }}>Send Jay your date, time, pickup and passengers. He replies personally.</p>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4,1fr)', gap: 6 }}>
+        <a href="mailto:1cab.victoria@gmail.com?subject=Book a Cab" style={{ ...btn, background: 'var(--gold)', color: '#000' }}>Email</a>
+        <a href="sms:+12509868284" style={{ ...btn, background: '#1a1a1a', color: '#ddd', border: '1px solid #2a2a2a' }}>Text</a>
+        <a href="https://wa.me/12509868284?text=Hi Jay, I'd like to book a ride." target="_blank" rel="noopener noreferrer" style={{ ...btn, background: '#25D366', color: '#fff' }}>WhatsApp</a>
+        <a href="tel:+12509868284" style={{ ...btn, background: '#1a1a1a', color: '#ddd', border: '1px solid #2a2a2a' }}>Call</a>
       </div>
     </div>
   )

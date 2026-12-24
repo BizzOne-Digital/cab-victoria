@@ -49,7 +49,7 @@ export default function ServicesPage() {
         <div className="gold-bar" />
         <p style={{fontSize:10,fontWeight:700,letterSpacing:'0.14em',textTransform:'uppercase',color:'var(--gold)',marginBottom:6}}>Everything Jay does</p>
         <h1 className="font-display" style={{fontSize:'clamp(2.5rem,8vw,6rem)',lineHeight:0.88}}>TRANSPORTATION{' '}<br /><span style={{color:'var(--gold)'}}>SERVICES</span>{' '}<span style={{display:'block',fontSize:'0.4em',lineHeight:1.4,marginTop:8}}>in Victoria, BC</span></h1>
-        <p style={{color:'rgba(255,255,255,0.4)',maxWidth:460,lineHeight:1.8,marginTop:10,fontSize:'clamp(12px,1.8vw,15px)'}}>From airport runs to stretch limos. Contact Jay for pricing — he responds personally and quickly.</p>
+        <p style={{color:'rgba(255,255,255,0.4)',maxWidth:460,lineHeight:1.8,marginTop:10,fontSize:'clamp(12px,1.8vw,15px)'}}>Book A Cab (in Victoria) covers everything from airport runs to stretch limos. Contact Jay for pricing — he responds personally and quickly.</p>
       </div>
     </section>
 
@@ -79,6 +79,7 @@ export default function ServicesPage() {
                 💡 {s.note}
               </div>
               <div style={{display:'flex',gap:8,flexWrap:'wrap'}}>
+                {s.id==='outstation-trips' && <Link href="/contact" className="btn-secondary" style={{fontSize:11,padding:'8px 16px'}}>Ask about an outstation trip</Link>}
                 {s.href && <Link href={s.href} className="btn-secondary" style={{fontSize:11,padding:'8px 16px'}}>Preview stops</Link>}
                 {'more' in s && s.more && <Link href={s.more} className="btn-secondary" style={{fontSize:11,padding:'8px 16px'}}>Learn more: {s.title}</Link>}
                 <a href={`mailto:1cab.victoria@gmail.com?subject=${s.title} Enquiry`} className="btn-primary" style={{fontSize:11,padding:'8px 16px'}}>✉ Email to Book</a>

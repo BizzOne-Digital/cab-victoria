@@ -38,8 +38,8 @@ const jsonLd = {
     {
       '@type': 'TaxiService',
       '@id': `${SITE}/#business`,
-      name: 'Book A Cab Victoria',
-      alternateName: ['Book A Cab', 'BookaCab', 'bookacab.ca'],
+      name: 'Book A Cab',
+      alternateName: ['Book A Cab Victoria', 'Bookacab Victoria', 'BookaCab', 'bookacab.ca'],
       url: SITE,
       image: `${SITE}/opengraph-image`,
       logo: `${SITE}/logo.png`,

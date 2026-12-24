@@ -92,7 +92,7 @@ export default function Navbar() {
             ].map(b => (
               <a key={b.label} href={b.href}
                 target={b.ext ? '_blank' : undefined}
-                rel={b.ext ? 'noreferrer' : undefined}
+                rel={b.ext ? 'noopener noreferrer' : undefined}
                 style={{display:'flex',alignItems:'center',gap:4,padding:'4px 12px',borderRadius:2,fontSize:11,fontWeight:700,letterSpacing:'0.05em',textTransform:'uppercase',background:b.bg,color:b.color,textDecoration:'none',border:b.border||'none',whiteSpace:'nowrap'}}
               >{b.label}</a>
             ))}
@@ -178,7 +178,7 @@ export default function Navbar() {
               ].map(b => (
                 <a key={b.label} href={b.href}
                   target={b.ext ? '_blank' : undefined}
-                  rel={b.ext ? 'noreferrer' : undefined}
+                  rel={b.ext ? 'noopener noreferrer' : undefined}
                   style={{display:'block',padding:'11px',textAlign:'center',background:b.bg,color:b.color,textDecoration:'none',borderRadius:4,fontSize:12,fontWeight:700,letterSpacing:'0.06em',textTransform:'uppercase',border:b.border||'none'}}
                 >{b.label}</a>
               ))}
@@ -197,9 +197,9 @@ export default function Navbar() {
         </button>
         {fabOpen && (
           <div className="fab-menu">
-            <a className="fab-item" href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noreferrer">⭐ Google Review</a>
-            <a className="fab-item" href="https://www.tripadvisor.com/UserReviewEdit-g181772-d34500352-Explore_Victoria_BC_with_Private_Bus-Sidney_Victoria_Capital_Regional_District_Vancouver_Is.html" target="_blank" rel="noreferrer">🦉 Tripadvisor Review</a>
-            <a className="fab-item" href="https://g.page/r/CU7QJF11gO34EBI" target="_blank" rel="noreferrer">📖 Read Reviews</a>
+            <a className="fab-item" href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noopener noreferrer">⭐ Google Review</a>
+            <a className="fab-item" href="https://www.tripadvisor.com/UserReviewEdit-g181772-d34500352-Explore_Victoria_BC_with_Private_Bus-Sidney_Victoria_Capital_Regional_District_Vancouver_Is.html" target="_blank" rel="noopener noreferrer">🦉 Tripadvisor Review</a>
+            <a className="fab-item" href="https://g.page/r/CU7QJF11gO34EBI" target="_blank" rel="noopener noreferrer">📖 Read Reviews</a>
           </div>
         )}
       </div>

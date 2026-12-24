@@ -125,7 +125,7 @@ export default function ToursPage() {
         <div className="gold-bar" />
         <p style={{fontSize:10,fontWeight:700,letterSpacing:'0.14em',textTransform:'uppercase',color:'var(--gold)',marginBottom:6}}>Explore Victoria your way</p>
         <h1 className="font-display" style={{fontSize:'clamp(2.2rem,7vw,5.5rem)',lineHeight:0.9}}>PRIVATE VICTORIA{' '}<br /><span style={{color:'var(--gold)'}}>CITY TOURS</span></h1>
-        <p style={{color:'rgba(255,255,255,0.4)',fontSize:'clamp(12px,1.8vw,14px)',maxWidth:480,lineHeight:1.7,marginTop:8}}>Pick a tour below to see all the stops. Every tour is fully customizable.</p>
+        <p style={{color:'rgba(255,255,255,0.4)',fontSize:'clamp(12px,1.8vw,14px)',maxWidth:480,lineHeight:1.7,marginTop:8}}>Private city tours by Book A Cab (in Victoria). Pick a tour below to see all the stops. Every tour is fully customizable.</p>
       </div>
     </section>
 

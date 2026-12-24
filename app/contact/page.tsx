@@ -83,7 +83,7 @@ export default function ContactPage() {
             {methods.map(m=>(
               <a key={m.label} href={m.href}
                 target={m.ext ? '_blank' : undefined}
-                rel={m.ext ? 'noreferrer' : undefined}
+                rel={m.ext ? 'noopener noreferrer' : undefined}
                 style={{display:'flex',alignItems:'center',gap:12,padding:'13px 15px',background:'rgba(255,255,255,0.02)',border:'1px solid #1a1a1a',marginBottom:7,textDecoration:'none',transition:'border-color 0.2s',borderRadius:2}}
                 onMouseEnter={e=>(e.currentTarget.style.borderColor='rgba(245,166,35,0.3)')}
                 onMouseLeave={e=>(e.currentTarget.style.borderColor='#1a1a1a')}
@@ -102,9 +102,9 @@ export default function ContactPage() {
               <p style={{fontSize:10,fontWeight:700,letterSpacing:'0.1em',textTransform:'uppercase',color:'#4285F4',marginBottom:7}}>⭐ Leave a Review</p>
               <p style={{fontSize:'clamp(11px,1.5vw,12px)',color:'rgba(255,255,255,0.3)',lineHeight:1.7,marginBottom:14}}>Had a great experience? Help other travellers find Book A Cab Victoria.</p>
               <div style={{display:'flex',gap:8,flexWrap:'wrap'}}>
-                <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:11,padding:'9px 18px'}}>⭐ Google ↗</a>
-                              <a href="https://www.tripadvisor.com/UserReviewEdit-g181772-d34500352-Explore_Victoria_BC_with_Private_Bus-Sidney_Victoria_Capital_Regional_District_Vancouver_Is.html" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:11,padding:'9px 18px'}}>Tripadvisor ↗</a>
-                <a href="https://www.viator.com/tours/Vancouver-Island/Personalized-Victoria-City-Tours-and-Accessible-Transportation/d30423-5664162P3" target="_blank" rel="noreferrer" className="btn-secondary" style={{fontSize:11,padding:'9px 18px'}}>Viator ↗</a>
+                <a href="https://g.page/r/CU7QJF11gO34EBI/review" target="_blank" rel="noopener noreferrer" className="btn-secondary" style={{fontSize:11,padding:'9px 18px'}}>⭐ Google ↗</a>
+                              <a href="https://www.tripadvisor.com/UserReviewEdit-g181772-d34500352-Explore_Victoria_BC_with_Private_Bus-Sidney_Victoria_Capital_Regional_District_Vancouver_Is.html" target="_blank" rel="noopener noreferrer" className="btn-secondary" style={{fontSize:11,padding:'9px 18px'}}>Tripadvisor ↗</a>
+                <a href="https://www.viator.com/tours/Vancouver-Island/Personalized-Victoria-City-Tours-and-Accessible-Transportation/d30423-5664162P3" target="_blank" rel="noopener noreferrer" className="btn-secondary" style={{fontSize:11,padding:'9px 18px'}}>Viator ↗</a>
               </div>
             </div>
           </div>
